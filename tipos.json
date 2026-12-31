@@ -1,0 +1,257 @@
+{
+ "Legislacao/Estados/AC.lean": {
+  "combustivelAte2026": "curiosidade",
+  "remessa_paga_mais_que_a_loja": "curiosidade",
+  "exportacaoNoTexto": "texto-morto",
+  "um_ano_de_diferenca": "conflito",
+  "doar_custa_mais_que_herdar": "curiosidade",
+  "colateral_sem_faixas": "conflito",
+  "quinhao_contra_monte": "contradicao",
+  "doar_aos_poucos": "brecha",
+  "aposentado_10_mil": "curiosidade",
+  "ex_governador_paga_menos": "curiosidade",
+  "pessoal_acima_do_prudencial": "contas"
+ },
+ "Legislacao/Estados/AL.lean": {
+  "iate_e_arma_abaixo_da_luz": "curiosidade",
+  "fundo_em_essencial": "conflito",
+  "moto_e_a_garagem": "curiosidade",
+  "iate_paga_um_por_cento": "curiosidade",
+  "locadora_paga_um_terco": "curiosidade",
+  "herdar_mais_ficar_com_menos": "degrau",
+  "doar_pela_metade": "curiosidade",
+  "aposentado_alagoano": "curiosidade",
+  "primario_acima_da_meta": "contas"
+ },
+ "Legislacao/Estados/AM.lean": {
+  "lei_contra_lc194": "conflito",
+  "fundo_na_tv_por_assinatura": "conflito",
+  "aviao_nao_paga": "curiosidade",
+  "degrau_do_milhao": "leituras",
+  "um_ano_e_ano_civil": "contradicao",
+  "primario2025": "contas"
+ },
+ "Legislacao/Estados/AP.lean": {
+  "refrigerante_menos_que_agua": "curiosidade",
+  "comunicacaoNoTexto": "texto-morto",
+  "carne_dois_numeros": "contradicao",
+  "jatinho_de_10_anos": "curiosidade",
+  "faixasHeranca": "degrau",
+  "pelo_monte_nao_pelo_quinhao": "conflito",
+  "abaixo_da_uniao_acima_do_empate": "contradicao"
+ },
+ "Legislacao/Estados/BA.lean": {
+  "etanol_acima_mesmo_com_decreto": "conflito",
+  "herdar_mais_deixa_menos": "degrau",
+  "abaixo_da_uniao": "conflito"
+ },
+ "Legislacao/Estados/CE.lean": {
+  "texto_velho_furaria_a_lc194": "texto-morto",
+  "numero_contra_extenso": "contradicao",
+  "doar_em_vida_custa_menos": "curiosidade",
+  "total_contra_quinhao": "conflito",
+  "reta_contra_faixas": "conflito",
+  "percentual_de_2024": "contas"
+ },
+ "Legislacao/Estados/DF.lean": {
+  "texto_acima_da_geral": "conflito",
+  "quem_gasta_mais_paga_menos": "conflito",
+  "fim_das_isencoes_em_2028": "curiosidade",
+  "novo_de_fora_paga": "conflito"
+ },
+ "Legislacao/Estados/ES.lean": {
+  "numeros_guardados": "curiosidade",
+  "procedencia": "conflito",
+  "nao_progressivo": "conflito"
+ },
+ "Legislacao/Estados/GO.lean": {
+  "novo_de_fora_paga": "conflito",
+  "nunca_cem": "contradicao"
+ },
+ "Legislacao/Estados/MA.lean": {
+  "fumacop_no_diesel": "conflito",
+  "letra_repetida": "contradicao",
+  "lugar_da_compra": "conflito",
+  "total_contra_faixas": "conflito",
+  "doar_em_vida": "curiosidade",
+  "percentual_sem_sinal": "contas"
+ },
+ "Legislacao/Estados/MG.lean": {
+  "essenciais_acima_do_geral": "conflito",
+  "abaixo_da_uniao": "conflito",
+  "procedencia": "conflito",
+  "rrf_nao_chega_a_100": "contradicao"
+ },
+ "Legislacao/Estados/MS.lean": {
+  "nao_progressivo": "conflito",
+  "fatiar_compensa": "brecha",
+  "acima_do_alerta": "contas",
+  "metaPrimario2025": "contas"
+ },
+ "Legislacao/Estados/MT.lean": {
+  "fundo_na_comunicacao": "conflito",
+  "degrau_dispensa": "degrau",
+  "degrau_9_mil": "degrau"
+ },
+ "Legislacao/Estados/PA.lean": {
+  "texto_acima_da_geral": "texto-morto",
+  "alcoolPeloInciso": "contradicao",
+  "geralNoTextoConsolidado": "texto-morto",
+  "doar_nunca_custa_mais": "curiosidade",
+  "moto_200_cc": "detalhe"
+ },
+ "Legislacao/Estados/PB.lean": {
+  "letra_cobra_acima_da_geral": "texto-morto",
+  "fundo_em_essencial": "conflito",
+  "luminaria_e_superflua": "curiosidade",
+  "eletrico_sem_teto": "curiosidade",
+  "monte_contra_quinhao": "conflito",
+  "doar_sai_mais_barato": "curiosidade",
+  "doar_aos_poucos": "brecha"
+ },
+ "Legislacao/Estados/PE.lean": {
+  "fundo_de_pobreza_em_produto_essencial": "conflito",
+  "compra_de_fora_paga_menos": "curiosidade",
+  "lei_cobra_o_que_a_constituicao_proibe": "conflito",
+  "doar_aos_poucos": "brecha"
+ },
+ "Legislacao/Estados/PI.lean": {
+  "aguardente_de_fora": "conflito",
+  "cesta_basica": "curiosidade",
+  "aviao_paga_menos_que_lancha": "curiosidade",
+  "isencao_trocou_de_regua": "curiosidade",
+  "meta_primaria": "contas"
+ },
+ "Legislacao/Estados/PR.lean": {
+  "quem_paga_menos": "conflito"
+ },
+ "Legislacao/Estados/RJ.lean": {
+  "essenciais_acima_da_geral": "conflito",
+  "limiteAdct": "conflito",
+  "quinhao_rj": "conflito",
+  "inciso_I_ambiguo": "contradicao",
+  "rj_menos_que_uniao": "conflito",
+  "rj_2025": "contas",
+  "parte_do_estado": "contradicao"
+ },
+ "Legislacao/Estados/RN.lean": {
+  "tv_por_assinatura": "conflito",
+  "importado": "conflito",
+  "locadora": "curiosidade",
+  "topo_contra_uniao": "conflito",
+  "dobro_por_salario": "conflito",
+  "fora_da_transicao": "contas",
+  "divida_pulou": "contas",
+  "caixa_zero": "contas"
+ },
+ "Legislacao/Estados/RO.lean": {
+  "aviao_de_linha_paga": "conflito",
+  "degrau_1250_upf": "degrau",
+  "aposentado_vizinhos": "curiosidade"
+ },
+ "Legislacao/Estados/RR.lean": {
+  "telecom_lei_e_sefaz": "texto-morto",
+  "carro_novo_12": "curiosidade",
+  "aviao_paga": "conflito",
+  "nao_progressivo": "conflito",
+  "abaixo_do_inss": "conflito",
+  "pessoal": "contas"
+ },
+ "Legislacao/Estados/SE.lean": {
+  "geral_mais_baixa": "curiosidade",
+  "jet_ski_dos_dois_lados": "curiosidade",
+  "cerveja_com_laranja": "curiosidade",
+  "eletrico_mais_caro": "curiosidade",
+  "herdar_mais_ficar_com_menos": "degrau",
+  "quotas_pagam_um_quarto": "brecha",
+  "doar_dinheiro_ou_imovel": "curiosidade",
+  "sem_regra_do_deficit": "curiosidade",
+  "rcl_caiu": "contas"
+ },
+ "Legislacao/Estados/SP.lean": {
+  "gasolina_acima_da_geral": "texto-morto",
+  "cerveja_e_vinho": "curiosidade",
+  "materialConstrucaoNumero": "contradicao",
+  "sp_menos_que_uniao": "conflito",
+  "sp_abaixo_do_217A": "contas"
+ },
+ "Legislacao/Estados/TO.lean": {
+  "texto_acima_da_geral": "texto-morto",
+  "fecoep_na_gasolina": "conflito",
+  "cerveja_dois_numeros": "contradicao",
+  "sem_isencao_por_idade": "curiosidade",
+  "eletrico_so_do_tocantins": "conflito",
+  "degraus": "degrau",
+  "pelo_monte": "conflito",
+  "doacao_sem_aliquota": "contradicao",
+  "professor_passa_do_dobro": "conflito"
+ },
+ "Legislacao/RegimesFinanceiros.lean": {
+  "reducao_eh_iss_de_2": "curiosidade",
+  "capta_caro_governo_devolve": "brecha",
+  "degraus": "curiosidade"
+ },
+ "Legislacao/Camara.lean": {
+  "cem_mil_em_dois": "contradicao",
+  "oito_milhoes_e_um_em_nenhum": "contradicao",
+  "um_milhao_350_em_duas": "contradicao"
+ },
+ "Legislacao/Icms.lean": {
+  "leituras_diferem": "leituras"
+ },
+ "Legislacao/Rpps.lean": {
+  "duas_leituras": "leituras",
+  "degrau_na_outra_leitura": "leituras"
+ },
+ "Legislacao/RegimesImoveis.lean": {
+  "leituras_tres_imoveis_caros": "leituras",
+  "degrau_quarto_imovel": "detalhe"
+ },
+ "Legislacao/RegimesServicos.lean": {
+  "degrau_da_gorjeta": "leituras",
+  "degrau_literal_geral": "curiosidade",
+  "degraus_feitos_para_tres_por_cento": "curiosidade",
+  "degrau_90_dias": "detalhe"
+ },
+ "Legislacao/Repasses.lean": {
+  "conflito_emenda_parcelamento": "contradicao"
+ },
+ "Legislacao/Royalties.lean": {
+  "nova_soma_101": "contradicao"
+ },
+ "Legislacao/Simples.lean": {
+  "queda_em_3_6_milhoes": "degrau"
+ },
+ "Legislacao/Patrimonio.lean": {
+  "degrau_um_hectare": "detalhe",
+  "degrau_uso": "detalhe",
+  "degrau_vinte_anos": "detalhe"
+ },
+ "Legislacao/Seletivo.lean": {
+  "degrau_potencia": "detalhe"
+ },
+ "Legislacao/TaxasFederais.lean": {
+  "pl2331_degraus_video": "degrau"
+ },
+ "Legislacao/Importacao.lean": {
+  "degrau_do_programa": "curiosidade"
+ },
+ "Legislacao/Inss.lean": {
+  "degrau_na_regra_antiga": "curiosidade"
+ },
+ "Legislacao/Investimentos.lean": {
+  "degrau_um_dia": "detalhe"
+ },
+ "Legislacao/Cbs2027.lean": {
+  "degrau_que_nao_chega": "curiosidade"
+ },
+ "Legislacao/Minimos.lean": {
+  "degraus_em_percentual": "curiosidade"
+ },
+ "Legislacao/Municipais.lean": {
+  "degrau_da_aliquota_unica": "curiosidade"
+ },
+ "Legislacao/LucroEmpresas.lean": {
+  "degrau_2028": "curiosidade"
+ }
+}

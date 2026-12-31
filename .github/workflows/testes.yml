@@ -1,0 +1,23 @@
+name: Testes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instala o Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Varre de novo e refaz a lista
+        run: python3 scripts/varrer.py && python3 scripts/lista.py --rigido
+      - name: O resultado é o mesmo que está guardado
+        run: git diff --exit-code --stat -- FUROS.md dados
+      - name: O caçador acha os defeitos inventados, e só eles
+        run: lake env lean Testes.lean

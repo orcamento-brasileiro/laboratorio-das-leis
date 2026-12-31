@@ -1,0 +1,1854 @@
+{
+ "leis": "ca4f92099cdc2580cf7db54b84c989b0e877cc64",
+ "regras": [
+  {
+   "onde": "União",
+   "regra": "Condecine do vídeo sob demanda (receita do ano)",
+   "modulo": "Legislacao/TaxasFederais.lean",
+   "procurou_ate": 200000000,
+   "degraus": [
+    {
+     "em": 4799999.99,
+     "salto": 12000.0,
+     "ate": 4812182.74
+    },
+    {
+     "em": 95999999.99,
+     "salto": 300000.0,
+     "ate": 96309278.35
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IBS e CBS do restaurante numa conta de R$ 100 (gorjeta, leitura literal)",
+   "modulo": "Legislacao/RegimesServicos.lean",
+   "procurou_ate": 1000,
+   "degraus": [
+    {
+     "em": 15.0,
+     "salto": 2.39,
+     "ate": 17.84
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "INSS do empregado",
+   "modulo": "Legislacao/Inss.lean",
+   "procurou_ate": 20000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IOF do VGBL (aporte no ano)",
+   "modulo": "Legislacao/Iof.lean",
+   "procurou_ate": 5000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IOF do empréstimo de um ano a empresa do Simples",
+   "modulo": "Legislacao/Iof.lean",
+   "procurou_ate": 200000,
+   "degraus": [
+    {
+     "em": 30000.0,
+     "salto": 597.87,
+     "ate": 30618.75
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IR da venda de ações no mês, com lucro de 25% do preço",
+   "modulo": "Legislacao/Investimentos.lean",
+   "procurou_ate": 100000,
+   "degraus": [
+    {
+     "em": 20000.0,
+     "salto": 750.0,
+     "ate": 20779.23
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IR da venda do único imóvel, com lucro de metade do preço",
+   "modulo": "Legislacao/Investimentos.lean",
+   "procurou_ate": 2000000,
+   "degraus": [
+    {
+     "em": 440000.0,
+     "salto": 33000.0,
+     "ate": 475675.68
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IR do ano, declaração simplificada",
+   "modulo": "Legislacao/DeclaracaoAnual.lean",
+   "procurou_ate": 600000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IR do mês, com o desconto simplificado",
+   "modulo": "Legislacao/ImpostoRenda.lean",
+   "procurou_ate": 60000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IR sobre ganho de capital",
+   "modulo": "Legislacao/Investimentos.lean",
+   "procurou_ate": 50000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IRPJ e CSLL no lucro presumido, comércio (receita do ano)",
+   "modulo": "Legislacao/LucroEmpresas.lean",
+   "procurou_ate": 50000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IRPJ e CSLL no lucro presumido, serviço (receita do ano)",
+   "modulo": "Legislacao/LucroEmpresas.lean",
+   "procurou_ate": 50000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "IRPJ e CSLL no lucro real (lucro do ano)",
+   "modulo": "Legislacao/LucroEmpresas.lean",
+   "procurou_ate": 5000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Imposto Seletivo do carro flex da pessoa com deficiência (base de 75% do preço)",
+   "modulo": "Legislacao/Seletivo.lean",
+   "procurou_ate": 1000000,
+   "degraus": [
+    {
+     "em": 200000.0,
+     "salto": 11434.5,
+     "ate": 212127.89
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Previdência do aposentado",
+   "modulo": "Legislacao/Rpps.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Previdência do aposentado, na outra leitura da lei",
+   "modulo": "Legislacao/Rpps.lean",
+   "procurou_ate": 100000,
+   "degraus": [
+    {
+     "em": 14514.3,
+     "salto": 120.78,
+     "ate": 14658.95
+    },
+    {
+     "em": 29028.57,
+     "salto": 513.83,
+     "ate": 29662.93
+    },
+    {
+     "em": 56605.73,
+     "salto": 1443.91,
+     "ate": 58456.9
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Previdência do servidor (salário)",
+   "modulo": "Legislacao/Rpps.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Retenção sobre dividendos do mês",
+   "modulo": "Legislacao/Dividendos.lean",
+   "procurou_ate": 1000000,
+   "degraus": [
+    {
+     "em": 50000.0,
+     "salto": 5000.0,
+     "ate": 55555.56
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Simples Nacional, Anexo I (receita do ano)",
+   "modulo": "Legislacao/Simples.lean",
+   "procurou_ate": 4800000,
+   "degraus": [],
+   "quedas": [
+    {
+     "em": 3600000.0,
+     "salto": 121500.0,
+     "ate": 3600000.0
+    }
+   ]
+  },
+  {
+   "onde": "União",
+   "regra": "Simples Nacional, Anexo II (receita do ano)",
+   "modulo": "Legislacao/Simples.lean",
+   "procurou_ate": 4800000,
+   "degraus": [],
+   "quedas": [
+    {
+     "em": 3600000.0,
+     "salto": 83700.0,
+     "ate": 3600000.0
+    }
+   ]
+  },
+  {
+   "onde": "União",
+   "regra": "Simples Nacional, Anexo III (receita do ano)",
+   "modulo": "Legislacao/Simples.lean",
+   "procurou_ate": 4800000,
+   "degraus": [],
+   "quedas": [
+    {
+     "em": 3600000.0,
+     "salto": 90360.0,
+     "ate": 3600000.0
+    }
+   ]
+  },
+  {
+   "onde": "União",
+   "regra": "Simples Nacional, Anexo IV (receita do ano)",
+   "modulo": "Legislacao/Simples.lean",
+   "procurou_ate": 4800000,
+   "degraus": [],
+   "quedas": [
+    {
+     "em": 3600000.0,
+     "salto": 248220.0,
+     "ate": 3600000.0
+    }
+   ]
+  },
+  {
+   "onde": "União",
+   "regra": "Simples Nacional, Anexo V (receita do ano)",
+   "modulo": "Legislacao/Simples.lean",
+   "procurou_ate": 4800000,
+   "degraus": [],
+   "quedas": [
+    {
+     "em": 3600000.0,
+     "salto": 207900.0,
+     "ate": 3600000.0
+    }
+   ]
+  },
+  {
+   "onde": "União",
+   "regra": "Taxa ambiental (TCFA), alto potencial (receita do ano)",
+   "modulo": "Legislacao/TaxasFederais.lean",
+   "procurou_ate": 50000000,
+   "degraus": [
+    {
+     "em": 244000.0,
+     "salto": 700.0,
+     "ate": 244700.0
+    },
+    {
+     "em": 1200000.0,
+     "salto": 900.0,
+     "ate": 1200900.0
+    },
+    {
+     "em": 12000000.0,
+     "salto": 7200.0,
+     "ate": 12007200.0
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Taxa da Anvisa, remédio novo (receita do ano)",
+   "modulo": "Legislacao/Fiscalizacao.lean",
+   "procurou_ate": 200000000,
+   "degraus": [
+    {
+     "em": 244000.0,
+     "salto": 4000.0,
+     "ate": 248000.0
+    },
+    {
+     "em": 1200000.0,
+     "salto": 24000.0,
+     "ate": 1224000.0
+    },
+    {
+     "em": 6000000.0,
+     "salto": 24000.0,
+     "ate": 6024000.0
+    },
+    {
+     "em": 20000000.0,
+     "salto": 12000.0,
+     "ate": 20012000.0
+    },
+    {
+     "em": 50000000.0,
+     "salto": 12000.0,
+     "ate": 50012000.0
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Taxa da CVM, companhia aberta (patrimônio)",
+   "modulo": "Legislacao/Fiscalizacao.lean",
+   "procurou_ate": 100000000000,
+   "degraus": [
+    {
+     "em": 4000000.0,
+     "salto": 3567.7,
+     "ate": 4003567.7
+    },
+    {
+     "em": 450000000.0,
+     "salto": 4644.17,
+     "ate": 450004644.17
+    },
+    {
+     "em": 2000000000.0,
+     "salto": 60939.33,
+     "ate": 2000060939.33
+    },
+    {
+     "em": 80000000000.0,
+     "salto": 474948.07,
+     "ate": 80000474948.07
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Taxa da CVM, fundo (patrimônio)",
+   "modulo": "Legislacao/Fiscalizacao.lean",
+   "procurou_ate": 20000000000,
+   "degraus": [
+    {
+     "em": 5031489.2,
+     "salto": 1581.13,
+     "ate": 5033070.33
+    },
+    {
+     "em": 10062978.4,
+     "salto": 2371.73,
+     "ate": 10065350.13
+    },
+    {
+     "em": 20125956.8,
+     "salto": 2371.73,
+     "ate": 20128328.53
+    },
+    {
+     "em": 40251913.6,
+     "salto": 3162.26,
+     "ate": 40255075.86
+    },
+    {
+     "em": 80503827.2,
+     "salto": 7589.52,
+     "ate": 80511416.72
+    },
+    {
+     "em": 161007654.4,
+     "salto": 10119.3,
+     "ate": 161017773.7
+    },
+    {
+     "em": 322015308.8,
+     "salto": 10119.33,
+     "ate": 322025428.13
+    },
+    {
+     "em": 644030617.6,
+     "salto": 10119.33,
+     "ate": 644040736.93
+    },
+    {
+     "em": 1288061215.2,
+     "salto": 6324.59,
+     "ate": 1288067539.79
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "União",
+   "regra": "Taxa da Susep, seguro de danos (margem de solvência)",
+   "modulo": "Legislacao/Fiscalizacao.lean",
+   "procurou_ate": 1000000000,
+   "degraus": [
+    {
+     "em": 4143499.99,
+     "salto": 16242.52,
+     "ate": 4159742.51
+    },
+    {
+     "em": 16574000.0,
+     "salto": 32485.04,
+     "ate": 16606485.04
+    },
+    {
+     "em": 82700000.0,
+     "salto": 64970.08,
+     "ate": 82764970.08
+    },
+    {
+     "em": 248610000.0,
+     "salto": 23203.6,
+     "ate": 248633203.6
+    },
+    {
+     "em": 745830000.0,
+     "salto": 23203.6,
+     "ate": 745853203.6
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AC",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AC.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AC",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/AC.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AC",
+   "regra": "herança da casa única",
+   "modulo": "Legislacao/Estados/AC.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 250000.0,
+     "salto": 8000.0,
+     "ate": 258333.34
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AC",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/AC.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AL",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AL.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 50000.0,
+     "salto": 250.0,
+     "ate": 50253.81
+    },
+    {
+     "em": 100000.0,
+     "salto": 500.0,
+     "ate": 100510.21
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AL",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/AL.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 1000000.0,
+     "salto": 20000.0,
+     "ate": 1021276.6
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AL",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/AL.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AM",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AM.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AM",
+   "regra": "herança, pelo espólio, um herdeiro",
+   "modulo": "Legislacao/Estados/AM.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 1000000.0,
+     "salto": 20000.0,
+     "ate": 1020408.17
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AM",
+   "regra": "herança, pelo quinhão",
+   "modulo": "Legislacao/Estados/AM.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AM",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/AM.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "AP",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 5000.0,
+     "salto": 50.0,
+     "ate": 5051.55
+    },
+    {
+     "em": 50000.0,
+     "salto": 500.0,
+     "ate": 50520.84
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AP",
+   "regra": "herança da casa",
+   "modulo": "Legislacao/Estados/AP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 20000.0,
+     "salto": 600.0,
+     "ate": 20618.56
+    },
+    {
+     "em": 50000.0,
+     "salto": 500.0,
+     "ate": 50520.84
+    },
+    {
+     "em": 100000.0,
+     "salto": 1000.0,
+     "ate": 101052.64
+    },
+    {
+     "em": 200000.0,
+     "salto": 2000.0,
+     "ate": 202127.66
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AP",
+   "regra": "herança, um herdeiro",
+   "modulo": "Legislacao/Estados/AP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 5000.0,
+     "salto": 50.0,
+     "ate": 5051.55
+    },
+    {
+     "em": 50000.0,
+     "salto": 500.0,
+     "ate": 50520.84
+    },
+    {
+     "em": 100000.0,
+     "salto": 1000.0,
+     "ate": 101052.64
+    },
+    {
+     "em": 200000.0,
+     "salto": 2000.0,
+     "ate": 202127.66
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "AP",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/AP.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "BA",
+   "regra": "IPVA do carro elétrico",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "procurou_ate": 2000000,
+   "degraus": [
+    {
+     "em": 300000.0,
+     "salto": 7500.0,
+     "ate": 307692.31
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "BA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 200000.0,
+     "salto": 1000.0,
+     "ate": 201036.27
+    },
+    {
+     "em": 300000.0,
+     "salto": 1500.0,
+     "ate": 301562.5
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "BA",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 4000.0,
+     "ate": 104166.67
+    },
+    {
+     "em": 200000.0,
+     "salto": 4000.0,
+     "ate": 204255.32
+    },
+    {
+     "em": 300000.0,
+     "salto": 6000.0,
+     "ate": 306521.74
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "BA",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "BA",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "CE",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/CE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "CE",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/CE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "CE",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/CE.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "DF",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/DF.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "DF",
+   "regra": "herança, um herdeiro",
+   "modulo": "Legislacao/Estados/DF.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 121404.4,
+     "salto": 4856.18,
+     "ate": 126462.92
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "DF",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/DF.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "ES",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/ES.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 24691.5,
+     "salto": 987.66,
+     "ate": 25720.32
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "ES",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/ES.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "ES",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/ES.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "GO",
+   "regra": "herança do imóvel único",
+   "modulo": "Legislacao/Estados/GO.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 60000.0,
+     "salto": 1900.0,
+     "ate": 61979.17
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "GO",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/GO.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 20000.0,
+     "salto": 400.0,
+     "ate": 20408.17
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "GO",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/GO.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "MA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 34041.0,
+     "salto": 340.41,
+     "ate": 34384.85
+    },
+    {
+     "em": 100000.0,
+     "salto": 500.0,
+     "ate": 100507.62
+    },
+    {
+     "em": 300000.0,
+     "salto": 1500.0,
+     "ate": 301530.62
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MA",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/MA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 51872.0,
+     "salto": 1556.16,
+     "ate": 53476.29
+    },
+    {
+     "em": 300000.0,
+     "salto": 3000.0,
+     "ate": 303125.0
+    },
+    {
+     "em": 600000.0,
+     "salto": 6000.0,
+     "ate": 606315.79
+    },
+    {
+     "em": 900000.0,
+     "salto": 9000.0,
+     "ate": 909574.47
+    },
+    {
+     "em": 1200000.0,
+     "salto": 12000.0,
+     "ate": 1212903.23
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MA",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/MA.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "MA",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/MA.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "MG",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MG.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 57899.0,
+     "salto": 2894.95,
+     "ate": 60946.32
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MG",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/MG.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "MS",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 3000.0,
+     "ate": 103092.79
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MS",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 6000.0,
+     "ate": 106382.98
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MS",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "MT",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MT.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 146107.49,
+     "salto": 265.65,
+     "ate": 146378.57
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MT",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/MT.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 411757.49,
+     "salto": 265.65,
+     "ate": 412028.57
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MT",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/MT.lean",
+   "procurou_ate": 100000,
+   "degraus": [
+    {
+     "em": 9000.0,
+     "salto": 235.06,
+     "ate": 9273.33
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "PA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PA",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/PA.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PA",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/PA.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PB",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PB.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PB",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/PB.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PB",
+   "regra": "herança, pela tabela publicada",
+   "modulo": "Legislacao/Estados/PB.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PB",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/PB.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PE",
+   "regra": "IPVA do carro a gás em 2028",
+   "modulo": "Legislacao/Estados/PE.lean",
+   "procurou_ate": 2000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 900.0,
+     "ate": 100922.14
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "PE",
+   "regra": "IPVA do carro elétrico em 2028",
+   "modulo": "Legislacao/Estados/PE.lean",
+   "procurou_ate": 2000000,
+   "degraus": [
+    {
+     "em": 150000.0,
+     "salto": 3600.0,
+     "ate": 153688.53
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "PE",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/PE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PI",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PI.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 3000.0,
+     "salto": 60.0,
+     "ate": 3061.23
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "PI",
+   "regra": "herança, um herdeiro",
+   "modulo": "Legislacao/Estados/PI.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 15000.0,
+     "salto": 400.0,
+     "ate": 15416.67
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "PI",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/PI.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PR",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/PR.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "PR",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/PR.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RJ",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RJ.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 347228.0,
+     "salto": 1736.14,
+     "ate": 349045.95
+    },
+    {
+     "em": 496040.0,
+     "salto": 2480.2,
+     "ate": 498650.74
+    },
+    {
+     "em": 992080.0,
+     "salto": 9920.8,
+     "ate": 1002634.05
+    },
+    {
+     "em": 1488120.0,
+     "salto": 14881.2,
+     "ate": 1504121.3
+    },
+    {
+     "em": 1984160.0,
+     "salto": 19841.6,
+     "ate": 2005726.96
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RJ",
+   "regra": "herança, com a isenção",
+   "modulo": "Legislacao/Estados/RJ.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 64485.2,
+     "salto": 2579.41,
+     "ate": 67172.09
+    },
+    {
+     "em": 347228.0,
+     "salto": 1736.14,
+     "ate": 349045.95
+    },
+    {
+     "em": 496040.0,
+     "salto": 2480.2,
+     "ate": 498650.74
+    },
+    {
+     "em": 992080.0,
+     "salto": 9920.8,
+     "ate": 1002634.05
+    },
+    {
+     "em": 1488120.0,
+     "salto": 14881.2,
+     "ate": 1504121.3
+    },
+    {
+     "em": 1984160.0,
+     "salto": 19841.6,
+     "ate": 2005726.96
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RJ",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/RJ.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RJ",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/RJ.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RN",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RN.lean",
+   "procurou_ate": 10000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RN",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/RN.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RN",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/RN.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RO",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RO.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 7716.52,
+     "salto": 154.33,
+     "ate": 7874.0
+    },
+    {
+     "em": 155575.0,
+     "salto": 1555.75,
+     "ate": 157178.87
+    },
+    {
+     "em": 767918.19,
+     "salto": 7679.18,
+     "ate": 775917.34
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RO",
+   "regra": "previdência do aposentado, com déficit",
+   "modulo": "Legislacao/Estados/RO.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RR",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RR.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 25874.49,
+     "salto": 1034.98,
+     "ate": 26952.6
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RR",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/RR.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RR",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/RR.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RS",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 283264.0,
+     "salto": 2832.64,
+     "ate": 286214.67
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RS",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 56652.8,
+     "salto": 1699.58,
+     "ate": 58404.95
+    },
+    {
+     "em": 283264.0,
+     "salto": 2832.64,
+     "ate": 286214.67
+    },
+    {
+     "em": 849792.0,
+     "salto": 8497.92,
+     "ate": 858737.18
+    },
+    {
+     "em": 1416320.0,
+     "salto": 14163.2,
+     "ate": 1431387.24
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RS",
+   "regra": "herança de imóvel urbano",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 124041.3,
+     "salto": 3721.24,
+     "ate": 127877.63
+    },
+    {
+     "em": 283264.0,
+     "salto": 2832.64,
+     "ate": 286214.67
+    },
+    {
+     "em": 849792.0,
+     "salto": 8497.92,
+     "ate": 858737.18
+    },
+    {
+     "em": 1416320.0,
+     "salto": 14163.2,
+     "ate": 1431387.24
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "RS",
+   "regra": "previdência do aposentado, com déficit",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "RS",
+   "regra": "previdência do servidor",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "SC",
+   "regra": "herança do imóvel de moradia",
+   "modulo": "Legislacao/Estados/SC.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 200000.0,
+     "salto": 9600.0,
+     "ate": 210322.59
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SC",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/SC.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 20000.0,
+     "salto": 200.0,
+     "ate": 20206.19
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SE",
+   "regra": "doação de dinheiro",
+   "modulo": "Legislacao/Estados/SE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 44535.0,
+     "salto": 890.7,
+     "ate": 45443.88
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SE",
+   "regra": "doação de imóvel",
+   "modulo": "Legislacao/Estados/SE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 44535.0,
+     "salto": 890.7,
+     "ate": 45443.88
+    },
+    {
+     "em": 614583.0,
+     "salto": 12291.66,
+     "ate": 627386.82
+    },
+    {
+     "em": 1076500.02,
+     "salto": 21530.0,
+     "ate": 1099404.28
+    },
+    {
+     "em": 2426979.36,
+     "salto": 48539.59,
+     "ate": 2479739.79
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SE",
+   "regra": "herança",
+   "modulo": "Legislacao/Estados/SE.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 44535.0,
+     "salto": 1336.05,
+     "ate": 45912.38
+    },
+    {
+     "em": 215282.19,
+     "salto": 6458.47,
+     "ate": 222152.9
+    },
+    {
+     "em": 1076500.02,
+     "salto": 21530.0,
+     "ate": 1099902.2
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SE",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/SE.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "SP",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 96050.0,
+     "salto": 3842.0,
+     "ate": 100052.09
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SP",
+   "regra": "herança da casa da família",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 192100.0,
+     "salto": 7684.0,
+     "ate": 200104.17
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SP",
+   "regra": "herança de imóvel único",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 96050.0,
+     "salto": 3842.0,
+     "ate": 100052.09
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "SP",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "SP",
+   "regra": "previdência do servidor, lida sobre a totalidade",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "procurou_ate": 100000,
+   "degraus": [
+    {
+     "em": 1621.0,
+     "salto": 16.21,
+     "ate": 1639.43
+    },
+    {
+     "em": 4174.58,
+     "salto": 83.49,
+     "ate": 4271.67
+    },
+    {
+     "em": 8475.55,
+     "salto": 169.51,
+     "ate": 8677.35
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "São Paulo (cidade)",
+   "regra": "IPTU de casa simples",
+   "modulo": "Legislacao/Municipais.lean",
+   "procurou_ate": 3000000,
+   "degraus": [],
+   "quedas": []
+  },
+  {
+   "onde": "TO",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/TO.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 25000.0,
+     "salto": 500.0,
+     "ate": 25510.21
+    },
+    {
+     "em": 100000.0,
+     "salto": 2000.0,
+     "ate": 102083.34
+    },
+    {
+     "em": 500000.0,
+     "salto": 10000.0,
+     "ate": 510638.3
+    },
+    {
+     "em": 2000000.0,
+     "salto": 40000.0,
+     "ate": 2043478.27
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "TO",
+   "regra": "herança, um herdeiro",
+   "modulo": "Legislacao/Estados/TO.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 25000.0,
+     "salto": 500.0,
+     "ate": 25510.21
+    },
+    {
+     "em": 100000.0,
+     "salto": 2000.0,
+     "ate": 102083.34
+    },
+    {
+     "em": 500000.0,
+     "salto": 10000.0,
+     "ate": 510638.3
+    },
+    {
+     "em": 2000000.0,
+     "salto": 40000.0,
+     "ate": 2043478.27
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "TO",
+   "regra": "previdência do aposentado",
+   "modulo": "Legislacao/Estados/TO.lean",
+   "procurou_ate": 100000,
+   "degraus": [],
+   "quedas": []
+  }
+ ],
+ "fatiar": [
+  {
+   "onde": "AC",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AC.lean",
+   "pedacos": 12,
+   "de_uma_vez": 73500.0,
+   "economia": 39500.0
+  },
+  {
+   "onde": "AL",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AL.lean",
+   "pedacos": 10,
+   "de_uma_vez": 20000.0,
+   "economia": 5000.0
+  },
+  {
+   "onde": "AM",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/AM.lean",
+   "pedacos": 7,
+   "de_uma_vez": 17000.0,
+   "economia": 17000.0
+  },
+  {
+   "onde": "BA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/BA.lean",
+   "pedacos": 5,
+   "de_uma_vez": 40000.0,
+   "economia": 10000.0
+  },
+  {
+   "onde": "CE",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/CE.lean",
+   "pedacos": 12,
+   "de_uma_vez": 71500.0,
+   "economia": 37500.0
+  },
+  {
+   "onde": "GO",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/GO.lean",
+   "pedacos": 12,
+   "de_uma_vez": 63500.0,
+   "economia": 29500.0
+  },
+  {
+   "onde": "MA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MA.lean",
+   "pedacos": 10,
+   "de_uma_vez": 20000.0,
+   "economia": 10000.0
+  },
+  {
+   "onde": "MS",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "pedacos": 10,
+   "de_uma_vez": 30000.0,
+   "economia": 30000.0
+  },
+  {
+   "onde": "MT",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/MT.lean",
+   "pedacos": 7,
+   "de_uma_vez": 32030.5,
+   "economia": 32030.5
+  },
+  {
+   "onde": "PA",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PA.lean",
+   "pedacos": 4,
+   "de_uma_vez": 30972.1,
+   "economia": 10972.1
+  },
+  {
+   "onde": "PB",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PB.lean",
+   "pedacos": 8,
+   "de_uma_vez": 37500.0,
+   "economia": 17500.0
+  },
+  {
+   "onde": "PE",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/PE.lean",
+   "pedacos": 12,
+   "de_uma_vez": 45400.0,
+   "economia": 44600.0
+  },
+  {
+   "onde": "PI",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/PI.lean",
+   "pedacos": 12,
+   "de_uma_vez": 39800.0,
+   "economia": 2200.0
+  },
+  {
+   "onde": "RJ",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RJ.lean",
+   "pedacos": 3,
+   "de_uma_vez": 60000.0,
+   "economia": 20000.0
+  },
+  {
+   "onde": "RN",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RN.lean",
+   "pedacos": 2,
+   "de_uma_vez": 35000.0,
+   "economia": 5000.0
+  },
+  {
+   "onde": "RO",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/RO.lean",
+   "pedacos": 7,
+   "de_uma_vez": 40000.0,
+   "economia": 20000.0
+  },
+  {
+   "onde": "RS",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/RS.lean",
+   "pedacos": 4,
+   "de_uma_vez": 40000.0,
+   "economia": 10000.0
+  },
+  {
+   "onde": "SC",
+   "regra": "herança e doação",
+   "modulo": "Legislacao/Estados/SC.lean",
+   "pedacos": 12,
+   "de_uma_vez": 65600.0,
+   "economia": 32400.0
+  },
+  {
+   "onde": "SE",
+   "regra": "doação de imóvel",
+   "modulo": "Legislacao/Estados/SE.lean",
+   "pedacos": 2,
+   "de_uma_vez": 40000.0,
+   "economia": 20000.0
+  },
+  {
+   "onde": "SP",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/SP.lean",
+   "pedacos": 11,
+   "de_uma_vez": 40000.0,
+   "economia": 40000.0
+  },
+  {
+   "onde": "TO",
+   "regra": "doação",
+   "modulo": "Legislacao/Estados/TO.lean",
+   "pedacos": 10,
+   "de_uma_vez": 60000.0,
+   "economia": 40000.0
+  }
+ ]
+}

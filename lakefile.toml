@@ -1,0 +1,12 @@
+name = "furos_nas_leis"
+defaultTargets = ["Furos"]
+
+# As leis vêm do repositório delas. Aqui não há cópia de lei nenhuma.
+[[require]]
+name = "legislacao_tributaria"
+git = "https://github.com/orcamento-brasileiro/legislacao-tributaria-em-lean"
+rev = "main"
+
+[[lean_lib]]
+name = "Furos"
+globs = ["Furos.+"]

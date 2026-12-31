@@ -1,0 +1,62 @@
+name: Rotina diária
+
+# Uma vez por dia (7h40 em Brasília): busca a versão nova das leis, varre de novo e, se algum furo
+# nasceu, mudou ou acabou, abre uma issue dizendo o quê. Se as leis não mudaram, não faz nada.
+on:
+  schedule:
+    - cron: "40 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency: rotina
+
+jobs:
+  rotina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instala o Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Varre as leis
+        run: |
+          set -o pipefail
+          python3 scripts/rotina.py 2>&1 | tee saida.txt
+      - name: Guarda o resultado
+        run: |
+          rm -f saida.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Rotina: leis na versão $(python3 -c 'import json; print(json.load(open("dados/degraus.json"))["leis"][:8])')"
+            git push -q
+            # Envio feito pelo robô não refaz a página sozinho: é preciso pedir.
+            gh api -X POST "repos/$GH_REPO/pages/builds" --silent || echo "::warning::a página não foi refeita"
+          elif [ $(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 )) -ge 50 ]; then
+            # O GitHub desliga a rotina de um repositório público que passa 60 dias parado.
+            git commit -q --allow-empty -m "Rotina: nada mudou em 50 dias"
+            git push -q
+          fi
+      - name: Avisa o que mudou
+        run: |
+          if [ -f dados/mudancas.md ]; then
+            gh issue create --title "O que mudou nos furos em $(date +%d/%m/%Y)" --label mudança --body-file dados/mudancas.md
+          fi
+      - name: Avisa se a rotina parou
+        if: failure()
+        run: |
+          if [ -z "$(gh issue list --label "rotina parada" --state open --json number -q '.[].number')" ]; then
+            { echo "A rotina de hoje não terminou: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+              echo; echo '```'; tail -c 3000 saida.txt 2>/dev/null; echo '```'; } > aviso.md
+            gh issue create --title "A rotina parou" --label "rotina parada" --body-file aviso.md
+          fi
