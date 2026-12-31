@@ -1,5 +1,5 @@
 import Legislacao
-import Furos.Motor
+import Pontos.Motor
 
 /-!
 # As regras que o caçador varre
@@ -11,7 +11,7 @@ Nos estados que olham o monte inteiro (AP, DF, PI, TO e o AM numa das leituras),
 herdeiro só.
 -/
 
-namespace Furos
+namespace Pontos
 
 def uniao : List Regra := [
   ⟨"União", "IR do mês, com o desconto simplificado", "Legislacao/ImpostoRenda.lean", fun r => ImpostoRenda.devido r ImpostoRenda.simplificado, 60000⟩,
@@ -148,4 +148,4 @@ def grupos : List (String × List Regra) := [("uniao", uniao), ("taxas", taxas),
 def doacoes : List Regra :=
   (heranca1 ++ heranca2).filter (fun r => (r.nome.splitOn "doação").length > 1)
 
-end Furos
+end Pontos

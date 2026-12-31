@@ -54,9 +54,9 @@
   },
   "Legislacao/Estados/MS.lean": {
    "nao_progressivo": {
-    "saiu": "Lei nova resolveu: a [Lei 6.678](https://acritica.net/economia/ms-itcd-progressivo-heranca-2-a-6-doacao-1-a-3-abril-2027/), de 16/12/2026, cobra 2%, 4% e 6% sobre a parte de cada herdeiro, a partir de 2027."
+    "saiu": "Lei nova resolveu: a [Lei 6.678](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/17/DO12364_17_12_2026.pdf), de 16/12/2026, cobra 2%, 4% e 6% sobre a parte de cada herdeiro, a partir de 1º/4/2027."
    },
-   "fatiar_compensa": "A Lei 6.678, de 16/12/2026, muda essa conta em 2027: passa a somar as doações dos 12 meses anteriores."
+   "fatiar_compensa": "A [Lei 6.678](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/17/DO12364_17_12_2026.pdf), de 16/12/2026, muda essa conta a partir de 1º/4/2027: passa a somar as doações dos 12 meses anteriores."
   },
   "Legislacao/Estados/MT.lean": {
    "fundo_na_comunicacao": "O texto diz isso, e o STF concordou (ADI 7.815): esse adicional deixa de valer em 1º de janeiro de 2027."

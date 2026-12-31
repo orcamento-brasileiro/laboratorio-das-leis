@@ -1,6 +1,6 @@
-title: Furos nas leis
+title: Pontos a conferir nas leis
 description: Laboratório experimental do Orçamento Brasileiro
 lang: pt-BR
 theme: jekyll-theme-primer
 include: []
-exclude: [README.md, LICENSE, Furos, scripts, dados, Testes.lean, Varrer.lean, tipos.json, lakefile.toml, lake-manifest.json, lean-toolchain]
+exclude: [README.md, LICENSE, Pontos, scripts, dados, Testes.lean, Varrer.lean, tipos.json, lakefile.toml, lake-manifest.json, lean-toolchain]

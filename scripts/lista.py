@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Gera FUROS.md: junta os degraus do caçador com os furos escritos como teorema nas leis.
+"""Gera LISTA.md: junta os degraus do caçador com os casos escritos como teorema nas leis.
 
-O texto de cada furo vem do comentário do teorema, no repositório das leis; aqui só fica o tipo
-(tipos.json). Se um furo da lista some da lei, ou aparece um "Achado" sem tipo, o script avisa."""
+O texto de cada caso vem do comentário do teorema, no repositório das leis; aqui só fica o tipo
+(tipos.json). Se um caso da lista some da lei, ou aparece um "Achado" sem tipo, o script avisa."""
 import json, pathlib, re, sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -18,7 +18,7 @@ TIPOS = {
     "degrau": ("Degraus em dinheiro, provados", "Um pouco a mais de valor muda a conta de uma vez."),
     "detalhe": ("Degraus por característica", "Uma cilindrada, um ano de idade ou um quilowatt-hora muda a conta de uma vez. Muitos são escolha do legislador, não erro."),
 }
-# comparações e contas públicas ficam nas leis, não são furo; "saiu" é o que não se sustentou na releitura
+# comparações e contas públicas ficam nas leis, não entram na lista; "saiu" é o que não se sustentou na releitura
 FORA = {"curiosidade", "contas", "saiu"}
 
 BLOCO = re.compile(r"/--((?:(?!-/).)*)-/\s*(theorem|def|abbrev)\s+([^\s:({\[]+)", re.S)
@@ -35,22 +35,22 @@ def ler_leis():
 
 
 def classificar(leis, tipos):
-    """Devolve os furos com tipo, os que sumiram da lei e os "Achado" ainda sem tipo."""
-    furos, sumiram, sem_tipo = [], [], []
+    """Devolve os casos com tipo, os que sumiram da lei e os "Achado" ainda sem tipo."""
+    casos, sumiram, sem_tipo = [], [], []
     for modulo, nomes in tipos.items():
         for nome, tipo in nomes.items():
             if (modulo, nome) not in leis:
                 sumiram.append(f"{modulo} · {nome}")
             elif tipo not in FORA:
-                furos.append((modulo, nome, tipo))
+                casos.append((modulo, nome, tipo))
     for (modulo, nome), a in leis.items():
         if nome in tipos.get(modulo, {}):
             continue
         if re.match(r"degraus?(_|$)", nome):
-            furos.append((modulo, nome, "detalhe" if CARACTERISTICA.search(nome) else "degrau"))
+            casos.append((modulo, nome, "detalhe" if CARACTERISTICA.search(nome) else "degrau"))
         elif "**Achado" in a["texto"]:
             sem_tipo.append(f"{modulo} · {nome}")
-    return furos, sumiram, sem_tipo
+    return casos, sumiram, sem_tipo
 
 
 def limpo(texto):
@@ -84,17 +84,17 @@ def main():
     leis = ler_leis()
     dados = json.loads((RAIZ / "dados/degraus.json").read_text())
     tipos = json.loads((RAIZ / "tipos.json").read_text())
-    furos, sumiram, sem_tipo = classificar(leis, tipos)
+    casos, sumiram, sem_tipo = classificar(leis, tipos)
     notas, data, saiu = relidos(tipos)
     nota = lambda k: f" **Relido em {data}:** {notas[k]}" if k in notas else ""
     versao = dados["leis"]
     link = lambda modulo, linha=None: f"{SITE}/{versao}/{modulo}" + (f"#L{linha}" if linha else "")
-    por_tipo = {t: sorted((f for f in furos if f[2] == t), key=lambda f: (onde(f[0]) != "União", f[0], leis[f[0], f[1]]["linha"])) for t in TIPOS}
+    por_tipo = {t: sorted((f for f in casos if f[2] == t), key=lambda f: (onde(f[0]) != "União", f[0], leis[f[0], f[1]]["linha"])) for t in TIPOS}
     regras = dados["regras"]
     n_degraus = sum(len(r["degraus"]) for r in regras)
 
-    o = ["<!-- Gerado por scripts/lista.py. Não edite à mão. -->", "", "# Lista de furos", "",
-         "**Laboratório.** Nada aqui foi conferido por um advogado, e um furo não é prova de erro: pode ser escolha de quem fez a lei. "
+    o = ["<!-- Gerado por scripts/lista.py. Não edite à mão. -->", "", "# Lista de pontos a conferir", "",
+         "**Laboratório.** Nada aqui foi conferido por um advogado, e estar na lista não é prova de erro: pode ser escolha de quem fez a lei. "
          "O Lean confere a conta; a leitura do texto é nossa.", "",
          "| O que é | Quantos |", "|---|---|",
          f"| [Degraus que o caçador achou sozinho](#degraus-que-o-caçador-achou-sozinho) | {n_degraus} em {sum(bool(r['degraus']) for r in regras)} de {len(regras)} regras |"]
@@ -131,9 +131,9 @@ def main():
         for modulo, nome, _ in por_tipo[t]:
             a = leis[modulo, nome]
             o.append(f"- **{onde(modulo)}** · {limpo(a['texto'])} [ver na lei]({link(modulo, a['linha'])})")
-    (RAIZ / "FUROS.md").write_text("\n".join(o) + "\n")
-    indice = {f"{m} · {n}": {"tipo": t, "texto": limpo(leis[m, n]["texto"])} for m, n, t in sorted(furos)}
-    (RAIZ / "dados/furos.json").write_text(json.dumps({"furos": indice, "sumiram": sumiram, "sem_tipo": sem_tipo}, ensure_ascii=False, indent=1) + "\n")
+    (RAIZ / "LISTA.md").write_text("\n".join(o) + "\n")
+    indice = {f"{m} · {n}": {"tipo": t, "texto": limpo(leis[m, n]["texto"])} for m, n, t in sorted(casos)}
+    (RAIZ / "dados/pontos.json").write_text(json.dumps({"pontos": indice, "sumiram": sumiram, "sem_tipo": sem_tipo}, ensure_ascii=False, indent=1) + "\n")
     print({t: len(v) for t, v in por_tipo.items()}, "| sumiram:", sumiram, "| sem tipo:", sem_tipo)
     return 1 if "--rigido" in sys.argv and (sumiram or sem_tipo) else 0
 

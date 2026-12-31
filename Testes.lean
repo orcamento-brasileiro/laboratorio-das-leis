@@ -1,9 +1,9 @@
-import Furos.Motor
+import Pontos.Motor
 
 /-! Testes do caçador com regras inventadas, em que se sabe onde está o defeito.
 Rode com `lake env lean Testes.lean`: sem erro, passou. -/
 
-open Furos
+open Pontos
 
 def pontos (as : List Achado) : List Nat := as.map (·.ponto)
 def g (f : Rat → Rat) : Nat → Rat := fun n => f (cent n)

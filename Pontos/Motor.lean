@@ -18,7 +18,7 @@ do trecho, vezes 0,02% do valor): numa herança de R$ 1 milhão com alíquotas d
 R$ 16. Por isso "nenhum" quer dizer "nenhum acima disso".
 -/
 
-namespace Furos
+namespace Pontos
 
 /-- `n` centavos em reais. -/
 def cent (n : Nat) : Rat := (n : Rat) / 100
@@ -115,4 +115,4 @@ def Regra.json (r : Regra) : String :=
     "\",\"procurou_ate\":" ++ toString r.ate ++
     ",\"degraus\":" ++ lista r.degraus ++ ",\"quedas\":" ++ lista r.quedas ++ "}"
 
-end Furos
+end Pontos

@@ -1,5 +1,5 @@
-name = "furos_nas_leis"
-defaultTargets = ["Furos"]
+name = "pontos_a_conferir_nas_leis"
+defaultTargets = ["Pontos"]
 
 # As leis vêm do repositório delas. Aqui não há cópia de lei nenhuma.
 [[require]]
@@ -8,5 +8,5 @@ git = "https://github.com/orcamento-brasileiro/legislacao-tributaria-em-lean"
 rev = "main"
 
 [[lean_lib]]
-name = "Furos"
-globs = ["Furos.+"]
+name = "Pontos"
+globs = ["Pontos.+"]
