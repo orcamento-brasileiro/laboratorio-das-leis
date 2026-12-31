@@ -47,4 +47,11 @@ Achou um engano, ou sabe de um furo que falta? Abra uma issue.
 
 ## Licença
 
-MIT. Veja [LICENSE](LICENSE).
+Copyright (C) 2026 Guilherme Prokisch.
+
+O código deste repositório é software livre, sob a licença GNU Affero General Public License, versão 3
+(AGPL-3.0; veja [LICENSE](LICENSE)). Você pode usar, estudar, mudar e distribuir. Se distribuir o
+programa, ou puser no ar uma versão modificada (um site, por exemplo), tem que oferecer o código dela
+sob a mesma licença.
+
+As versões publicadas antes desta mudança saíram sob a licença MIT e continuam sob ela.
