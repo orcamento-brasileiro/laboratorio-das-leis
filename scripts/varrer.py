@@ -18,8 +18,8 @@ def main():
     r = subprocess.run(["lake", "build"], cwd=RAIZ, capture_output=True, text=True)
     if r.returncode:
         erros = [l for l in r.stdout.splitlines() if "error" in l]
-        aqui = any("Pontos/" in l for l in erros)
-        sys.exit(("uma regra vigiada mudou de nome ou de forma nas leis; acerte Pontos/Regras.lean:" if aqui
+        aqui = any("Furos/" in l for l in erros)
+        sys.exit(("uma regra vigiada mudou de nome ou de forma nas leis; acerte Furos/Regras.lean:" if aqui
                   else "o repositório das leis não compila nesta versão; o problema é lá, não aqui:") + "\n" + "\n".join(erros[:20]))
     nomes = subprocess.run(LEAN + ["grupos"], cwd=RAIZ, capture_output=True, text=True, check=True).stdout.split()
     with ThreadPoolExecutor(4) as ex:

@@ -25,7 +25,7 @@ def saltos(antes, depois, o_que):
 
 
 def comparar(da, dd, fa, fd):
-    """`da`, `dd`: degraus.json de antes e de depois; `fa`, `fd`: pontos.json. Devolve as linhas do aviso."""
+    """`da`, `dd`: degraus.json de antes e de depois; `fa`, `fd`: furos.json. Devolve as linhas do aviso."""
     chave = lambda r: (r["onde"], r["regra"])
     antes, depois = {chave(r): r for r in da["regras"]}, {chave(r): r for r in dd["regras"]}
     o = []
@@ -34,10 +34,10 @@ def comparar(da, dd, fa, fd):
             o += [f"{k[0]}, {k[1]}: {l}" for l in saltos(antes[k], depois[k], q)]
     o += [f"{k[0]}, {k[1]}: regra nova na varredura, com {len(depois[k]['degraus'])} degraus" for k in sorted(depois.keys() - antes.keys())]
     o += [f"{k[0]}, {k[1]}: saiu da varredura" for k in sorted(antes.keys() - depois.keys())]
-    a, d = fa["pontos"], fd["pontos"]
-    o += [f"**caso novo** ({d[k]['tipo']}) em `{k}`: {d[k]['texto']}" for k in sorted(d.keys() - a.keys())]
-    o += [f"caso saiu da lista: `{k}`: {a[k]['texto']}" for k in sorted(a.keys() - d.keys())]
-    o += [f"o texto do caso mudou, conferir: `{k}`: {d[k]['texto']}" for k in sorted(a.keys() & d.keys()) if a[k]["texto"] != d[k]["texto"]]
+    a, d = fa["furos"], fd["furos"]
+    o += [f"**furo novo** ({d[k]['tipo']}) em `{k}`: {d[k]['texto']}" for k in sorted(d.keys() - a.keys())]
+    o += [f"furo saiu da lista: `{k}`: {a[k]['texto']}" for k in sorted(a.keys() - d.keys())]
+    o += [f"o texto do furo mudou, conferir: `{k}`: {d[k]['texto']}" for k in sorted(a.keys() & d.keys()) if a[k]["texto"] != d[k]["texto"]]
     o += [f"achado novo, ainda sem tipo: `{k}`" for k in fd["sem_tipo"] if k not in fa["sem_tipo"]]
     return o
 

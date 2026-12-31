@@ -1,9 +1,9 @@
-import Pontos.Regras
+import Furos.Regras
 
 /-! `lake env lean --run Varrer.lean <grupo>` varre um grupo de regras (ou `fatiar`) e escreve um JSON
 por linha. `scripts/varrer.py` roda todos os grupos ao mesmo tempo. -/
 
-open Pontos in
+open Furos in
 def main (args : List String) : IO UInt32 := do
   match args with
   | ["grupos"] => for (g, _) in grupos do IO.println g

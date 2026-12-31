@@ -18,6 +18,6 @@ jobs:
       - name: Varre de novo e refaz a lista
         run: python3 scripts/varrer.py && python3 scripts/lista.py --rigido
       - name: O resultado é o mesmo que está guardado
-        run: git diff --exit-code --stat -- LISTA.md dados
+        run: git diff --exit-code --stat -- FUROS.md dados
       - name: O caçador acha os defeitos inventados, e só eles
         run: lake env lean Testes.lean

@@ -1,6 +1,6 @@
 name: Rotina diária
 
-# Uma vez por dia (7h40 em Brasília): busca a versão nova das leis, varre de novo e, se algum caso
+# Uma vez por dia (7h40 em Brasília): busca a versão nova das leis, varre de novo e, se algum furo
 # nasceu, mudou ou acabou, abre uma issue dizendo o quê. Se as leis não mudaram, não faz nada.
 on:
   schedule:
@@ -50,7 +50,7 @@ jobs:
       - name: Avisa o que mudou
         run: |
           if [ -f dados/mudancas.md ]; then
-            gh issue create --title "O que mudou na lista em $(date +%d/%m/%Y)" --label mudança --body-file dados/mudancas.md
+            gh issue create --title "O que mudou nos furos em $(date +%d/%m/%Y)" --label mudança --body-file dados/mudancas.md
           fi
       - name: Avisa se a rotina parou
         if: failure()
