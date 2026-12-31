@@ -1,0 +1,122 @@
+{
+ "data": "31/12/2026",
+ "casos": {
+  "Legislacao/Estados/AC.lean": {
+   "um_ano_de_diferenca": "O texto diz isso (LC 483/2024, art. 13, VIII: \"contados a partir do ano subsequente\").",
+   "colateral_sem_faixas": "O texto diz isso (LC 373/2020, art. 29, V)."
+  },
+  "Legislacao/Estados/AL.lean": {
+   "fundo_em_essencial": "O texto diz isso (art. 2º-A, com a redação de 2023)."
+  },
+  "Legislacao/Estados/AM.lean": {
+   "lei_contra_lc194": "Os 25% e os 30% continuam na lei (LC 19/97, art. 12). Como o estado já aplica 20% por decreto, o caso mudou para este grupo.",
+   "fundo_na_tv_por_assinatura": "O texto diz isso (Lei 4.454, § 1º, X)."
+  },
+  "Legislacao/Estados/AP.lean": {
+   "pelo_monte_nao_pelo_quinhao": "O texto diz isso (Lei 3.149/2024, art. 13, § 1º)."
+  },
+  "Legislacao/Estados/BA.lean": {
+   "etanol_acima_mesmo_com_decreto": "O texto diz isso (art. 16-A, parágrafo único, I).",
+   "abaixo_da_uniao": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita 14% para o estado com déficit, e a Bahia cobra 14% e 15%, nunca menos."
+   }
+  },
+  "Legislacao/Estados/CE.lean": {
+   "total_contra_quinhao": "O texto diz isso. A lei nova da herança (Lei 20.075, de 21/12/2026, lida no LegisWeb), que vale a partir de 2027, repete a regra no art. 26, § 1º, com as mesmas faixas.",
+   "reta_contra_faixas": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita alíquota única de 14% para o estado com déficit. Cobrar menos que a União de um salário alto não é, por si só, contra a regra."
+   },
+   "numero_contra_extenso": "A lei nova (Lei 20.075, de 21/12/2026, lida no LegisWeb) corrige esse ponto a partir de 2027: número e extenso dizem 150 mil Ufirces."
+  },
+  "Legislacao/Estados/DF.lean": {
+   "texto_acima_da_geral": "O texto diz isso (art. 18). A gasolina paga hoje um valor fixo por litro (LC 192), então os 25% dela não são usados.",
+   "quem_gasta_mais_paga_menos": "O texto diz isso (art. 18).",
+   "novo_de_fora_paga": "O texto diz isso (Lei 6.466, § 6º, I)."
+  },
+  "Legislacao/Estados/ES.lean": {
+   "procedencia": "O texto diz isso (Lei 7.000, art. 20: inciso I, \"e\", para a cachaça; inciso II, \"o\", para o leite).",
+   "nao_progressivo": "O texto diz isso (Lei 10.011, art. 12: 4% para todos)."
+  },
+  "Legislacao/Estados/GO.lean": {
+   "novo_de_fora_paga": "O texto diz isso (art. 94, § 5º, I, com a redação de 2024)."
+  },
+  "Legislacao/Estados/MA.lean": {
+   "fumacop_no_diesel": "O texto diz isso, mas o diesel paga hoje um valor fixo por litro (LC 192). Por isso o caso mudou para este grupo.",
+   "lugar_da_compra": "O texto diz isso (Lei 7.799: art. 92, XI, para o elétrico; art. 88, § 3º, incluído pela Lei 11.184, para a locadora).",
+   "total_contra_faixas": "O texto diz isso (Lei 7.799, art. 110: a alíquota sai da \"soma dos valores venais\")."
+  },
+  "Legislacao/Estados/MG.lean": {
+   "essenciais_acima_do_geral": "Os cinco números continuam no texto (Lei 6.763, art. 12 e Tabela F). A gasolina paga hoje um valor fixo por litro (LC 192). Sem aviso de que caíram, sobram a luz do comércio e o combustível de avião.",
+   "abaixo_da_uniao": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) compara o total arrecadado de todos os servidores, não cada salário. Nossa conta era salário a salário; a do total nós não fizemos."
+   },
+   "procedencia": "O texto diz isso (\"fabricado no Estado\", redação da Lei 25.378/2025)."
+  },
+  "Legislacao/Estados/MS.lean": {
+   "nao_progressivo": {
+    "saiu": "Lei nova resolveu: a [Lei 6.678](https://acritica.net/economia/ms-itcd-progressivo-heranca-2-a-6-doacao-1-a-3-abril-2027/), de 16/12/2026, cobra 2%, 4% e 6% sobre a parte de cada herdeiro, a partir de 2027."
+   },
+   "fatiar_compensa": "A Lei 6.678, de 16/12/2026, muda essa conta em 2027: passa a somar as doações dos 12 meses anteriores."
+  },
+  "Legislacao/Estados/MT.lean": {
+   "fundo_na_comunicacao": "O texto diz isso, e o STF concordou (ADI 7.815): esse adicional deixa de valer em 1º de janeiro de 2027."
+  },
+  "Legislacao/Estados/PB.lean": {
+   "fundo_em_essencial": "O texto diz isso (Lei 7.611/2004, art. 2º). No telefone, o [STF já decidiu](https://noticias.stf.jus.br/?p=160690) que o adicional é inconstitucional; a cobrança pode ir só até 31/12/2026.",
+   "monte_contra_quinhao": "O texto diz isso (Lei 5.123, art. 7º, lida no LegisWeb com mudanças até setembro de 2026)."
+  },
+  "Legislacao/Estados/PE.lean": {
+   "fundo_de_pobreza_em_produto_essencial": "O texto diz isso (Lei 12.523: etanol na lista desde 2019; Lei 15.730, art. 40-C, para a gasolina).",
+   "lei_cobra_o_que_a_constituicao_proibe": "O texto diz isso (arts. 12-G e 12-H)."
+  },
+  "Legislacao/Estados/PI.lean": {
+   "aguardente_de_fora": "O texto diz isso (LC 269/2022, art. 23, § 11, IV, lido no LegisWeb)."
+  },
+  "Legislacao/Estados/PR.lean": {
+   "quem_paga_menos": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita alíquota única de 14% para o estado com déficit. Cobrar menos que a União de um salário alto não é, por si só, contra a regra."
+   }
+  },
+  "Legislacao/Estados/RJ.lean": {
+   "essenciais_acima_da_geral": "O texto diz isso (Lei 2.657, art. 14, VIII, XX e XXVII). A gasolina paga hoje um valor fixo por litro (LC 192), então os 32% não são usados.",
+   "limiteAdct": "O texto diz isso (LC 210/2023, art. 2º, I e IV). **Correção:** há decisão do STF, sim. Em março de 2026 ele [derrubou o adicional](https://noticias.stf.jus.br/?p=160690) sobre telefone e energia; a cobrança pode ir só até 31/12/2026, sem devolução.",
+   "quinhao_rj": "O texto diz isso (Lei 7.174/2015, art. 26: \"considerando-se a totalidade dos bens e direitos transmitidos\").",
+   "rj_menos_que_uniao": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita alíquota única de 14% para o estado com déficit. Cobrar menos que a União de um salário alto não é, por si só, contra a regra."
+   }
+  },
+  "Legislacao/Estados/RN.lean": {
+   "tv_por_assinatura": "O texto diz isso: a Lei 11.999 revogou o item 9 da lista dos 25% (energia) e deixou o item 10 (TV).",
+   "importado": "O texto diz isso (Lei 6.968, art. 27, I, \"c\", 1).",
+   "topo_contra_uniao": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) compara o total arrecadado de todos os servidores, não cada salário. Nossa conta era salário a salário; a do total nós não fizemos."
+   },
+   "dobro_por_salario": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) mede o dobro pelo total das contribuições, não por servidor."
+   }
+  },
+  "Legislacao/Estados/RO.lean": {
+   "aviao_de_linha_paga": "O texto diz isso (Lei 950/2000, art. 5º, I, \"a\"; texto da Sefin com mudanças até 2023)."
+  },
+  "Legislacao/Estados/RR.lean": {
+   "aviao_paga": "O texto diz isso (arts. 98 e 100). O art. 100 fala em alíquotas \"máximas\", então o regulamento pode cobrar menos; não lemos o regulamento.",
+   "nao_progressivo": "O texto diz isso (art. 79; a versão que achamos vai até maio de 2025).",
+   "abaixo_do_inss": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) compara o total arrecadado, não cada salário, também para o estado sem déficit. A conta do total nós não fizemos."
+   }
+  },
+  "Legislacao/Estados/SP.lean": {
+   "sp_menos_que_uniao": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) compara o total arrecadado de todos os servidores, não cada salário. Nossa conta era salário a salário; a do total nós não fizemos."
+   }
+  },
+  "Legislacao/Estados/TO.lean": {
+   "fecoep_na_gasolina": "O texto diz isso (art. 27, § 11), mas não é mais usado: o STF derrubou os 27% do telefone (ADI 7.113) e a gasolina paga um valor fixo por litro (§ 14). Por isso o caso mudou para este grupo.",
+   "eletrico_so_do_tocantins": "O texto diz isso (art. 71, XIX, com a redação da Lei 5.061/2026).",
+   "pelo_monte": "O texto diz isso (art. 61, § 1º).",
+   "professor_passa_do_dobro": {
+    "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) deixa a contribuição suplementar fora do limite do dobro, e a lei do Tocantins chama os 8% de \"suplementar\"."
+   }
+  }
+ }
+}

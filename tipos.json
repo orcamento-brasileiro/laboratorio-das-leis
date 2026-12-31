@@ -24,7 +24,7 @@
   "primario_acima_da_meta": "contas"
  },
  "Legislacao/Estados/AM.lean": {
-  "lei_contra_lc194": "conflito",
+  "lei_contra_lc194": "texto-morto",
   "fundo_na_tv_por_assinatura": "conflito",
   "aviao_nao_paga": "curiosidade",
   "degrau_do_milhao": "leituras",
@@ -43,14 +43,14 @@
  "Legislacao/Estados/BA.lean": {
   "etanol_acima_mesmo_com_decreto": "conflito",
   "herdar_mais_deixa_menos": "degrau",
-  "abaixo_da_uniao": "conflito"
+  "abaixo_da_uniao": "saiu"
  },
  "Legislacao/Estados/CE.lean": {
   "texto_velho_furaria_a_lc194": "texto-morto",
   "numero_contra_extenso": "contradicao",
   "doar_em_vida_custa_menos": "curiosidade",
   "total_contra_quinhao": "conflito",
-  "reta_contra_faixas": "conflito",
+  "reta_contra_faixas": "saiu",
   "percentual_de_2024": "contas"
  },
  "Legislacao/Estados/DF.lean": {
@@ -69,7 +69,7 @@
   "nunca_cem": "contradicao"
  },
  "Legislacao/Estados/MA.lean": {
-  "fumacop_no_diesel": "conflito",
+  "fumacop_no_diesel": "texto-morto",
   "letra_repetida": "contradicao",
   "lugar_da_compra": "conflito",
   "total_contra_faixas": "conflito",
@@ -78,12 +78,12 @@
  },
  "Legislacao/Estados/MG.lean": {
   "essenciais_acima_do_geral": "conflito",
-  "abaixo_da_uniao": "conflito",
+  "abaixo_da_uniao": "saiu",
   "procedencia": "conflito",
   "rrf_nao_chega_a_100": "contradicao"
  },
  "Legislacao/Estados/MS.lean": {
-  "nao_progressivo": "conflito",
+  "nao_progressivo": "saiu",
   "fatiar_compensa": "brecha",
   "acima_do_alerta": "contas",
   "metaPrimario2025": "contas"
@@ -123,14 +123,14 @@
   "meta_primaria": "contas"
  },
  "Legislacao/Estados/PR.lean": {
-  "quem_paga_menos": "conflito"
+  "quem_paga_menos": "saiu"
  },
  "Legislacao/Estados/RJ.lean": {
   "essenciais_acima_da_geral": "conflito",
   "limiteAdct": "conflito",
   "quinhao_rj": "conflito",
   "inciso_I_ambiguo": "contradicao",
-  "rj_menos_que_uniao": "conflito",
+  "rj_menos_que_uniao": "saiu",
   "rj_2025": "contas",
   "parte_do_estado": "contradicao"
  },
@@ -138,8 +138,8 @@
   "tv_por_assinatura": "conflito",
   "importado": "conflito",
   "locadora": "curiosidade",
-  "topo_contra_uniao": "conflito",
-  "dobro_por_salario": "conflito",
+  "topo_contra_uniao": "saiu",
+  "dobro_por_salario": "saiu",
   "fora_da_transicao": "contas",
   "divida_pulou": "contas",
   "caixa_zero": "contas"
@@ -154,7 +154,7 @@
   "carro_novo_12": "curiosidade",
   "aviao_paga": "conflito",
   "nao_progressivo": "conflito",
-  "abaixo_do_inss": "conflito",
+  "abaixo_do_inss": "saiu",
   "pessoal": "contas"
  },
  "Legislacao/Estados/SE.lean": {
@@ -172,19 +172,19 @@
   "gasolina_acima_da_geral": "texto-morto",
   "cerveja_e_vinho": "curiosidade",
   "materialConstrucaoNumero": "contradicao",
-  "sp_menos_que_uniao": "conflito",
+  "sp_menos_que_uniao": "saiu",
   "sp_abaixo_do_217A": "contas"
  },
  "Legislacao/Estados/TO.lean": {
   "texto_acima_da_geral": "texto-morto",
-  "fecoep_na_gasolina": "conflito",
+  "fecoep_na_gasolina": "texto-morto",
   "cerveja_dois_numeros": "contradicao",
   "sem_isencao_por_idade": "curiosidade",
   "eletrico_so_do_tocantins": "conflito",
   "degraus": "degrau",
   "pelo_monte": "conflito",
   "doacao_sem_aliquota": "contradicao",
-  "professor_passa_do_dobro": "conflito"
+  "professor_passa_do_dobro": "saiu"
  },
  "Legislacao/RegimesFinanceiros.lean": {
   "reducao_eh_iss_de_2": "curiosidade",

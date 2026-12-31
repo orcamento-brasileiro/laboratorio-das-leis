@@ -18,7 +18,8 @@ TIPOS = {
     "degrau": ("Degraus em dinheiro, provados", "Um pouco a mais de valor muda a conta de uma vez."),
     "detalhe": ("Degraus por característica", "Uma cilindrada, um ano de idade ou um quilowatt-hora muda a conta de uma vez. Muitos são escolha do legislador, não erro."),
 }
-FORA = {"curiosidade", "contas"}  # comparações e contas públicas: ficam nas leis, não são furo da lei
+# comparações e contas públicas ficam nas leis, não são furo; "saiu" é o que não se sustentou na releitura
+FORA = {"curiosidade", "contas", "saiu"}
 
 BLOCO = re.compile(r"/--((?:(?!-/).)*)-/\s*(theorem|def|abbrev)\s+([^\s:({\[]+)", re.S)
 CARACTERISTICA = re.compile(r"cc$|_cv|_hp|anos|kwh|cilindrada|potencia|luz|moto|frota|veiculo")
@@ -58,6 +59,18 @@ def limpo(texto):
     return t[:1].upper() + t[1:]
 
 
+def relidos(tipos):
+    """O que a releitura do texto oficial disse de cada caso (releitura.json): {(modulo, nome): nota}, a
+    data, e os que saíram da lista com o motivo. Quem saiu tem de estar como "saiu" em tipos.json."""
+    r = json.loads((RAIZ / "releitura.json").read_text())
+    casos = {(m, n): v for m, d in r["casos"].items() for n, v in d.items()}
+    saiu = {k: v["saiu"] for k, v in casos.items() if isinstance(v, dict)}
+    marcados = {(m, n) for m, d in tipos.items() for n, t in d.items() if t == "saiu"}
+    if saiu.keys() != marcados:
+        sys.exit(f"releitura.json e tipos.json não batem: {sorted(saiu.keys() ^ marcados)}")
+    return {k: v for k, v in casos.items() if k not in saiu}, r["data"], saiu
+
+
 def reais(x):
     return "R$ " + f"{x:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".")
 
@@ -70,7 +83,10 @@ def onde(modulo):
 def main():
     leis = ler_leis()
     dados = json.loads((RAIZ / "dados/degraus.json").read_text())
-    furos, sumiram, sem_tipo = classificar(leis, json.loads((RAIZ / "tipos.json").read_text()))
+    tipos = json.loads((RAIZ / "tipos.json").read_text())
+    furos, sumiram, sem_tipo = classificar(leis, tipos)
+    notas, data, saiu = relidos(tipos)
+    nota = lambda k: f" **Relido em {data}:** {notas[k]}" if k in notas else ""
     versao = dados["leis"]
     link = lambda modulo, linha=None: f"{SITE}/{versao}/{modulo}" + (f"#L{linha}" if linha else "")
     por_tipo = {t: sorted((f for f in furos if f[2] == t), key=lambda f: (onde(f[0]) != "União", f[0], leis[f[0], f[1]]["linha"])) for t in TIPOS}
@@ -85,6 +101,7 @@ def main():
     for t, (titulo, _) in TIPOS.items():
         ancora = re.sub(r"[^\w -]", "", titulo.lower()).replace(" ", "-")
         o.append(f"| [{titulo}](#{ancora}) | {len(por_tipo[t])} |")
+    o.append(f"| [Saíram da lista depois da releitura](#saíram-da-lista-depois-da-releitura) | {len(saiu)} |")
     if sumiram or sem_tipo:
         o += ["", "## Precisa de atenção", ""]
         o += [f"- sumiu ou mudou de nome na lei: `{s}`" for s in sumiram] + [f"- achado novo, ainda sem tipo: `{s}`" for s in sem_tipo]
@@ -93,7 +110,10 @@ def main():
         o += ["", f"## {titulo}", "", explica, ""]
         for modulo, nome, _ in por_tipo[t]:
             a = leis[modulo, nome]
-            o.append(f"- **{onde(modulo)}** · {limpo(a['texto'])} [ver na lei]({link(modulo, a['linha'])})")
+            o.append(f"- **{onde(modulo)}** · {limpo(a['texto'])}{nota((modulo, nome))} [ver na lei]({link(modulo, a['linha'])})")
+    o += ["", "## Saíram da lista depois da releitura", "", f"Em {data} relemos o texto oficial, e estes casos não se sustentaram ou uma lei nova os resolveu.", ""]
+    for k in sorted(saiu.keys() & leis.keys()):
+        o.append(f"- **{onde(k[0])}** · {limpo(leis[k]['texto'])} **Por que saiu:** {saiu[k]} [ver na lei]({link(k[0], leis[k]['linha'])})")
     o += ["", "## Degraus que o caçador achou sozinho", "",
           "Quem passa do ponto por R$ 0,01 paga o salto de uma vez e só volta a ter o mesmo dinheiro no fim da armadilha.", "",
           "| Onde | Regra | Ponto | R$ 0,01 a mais custa | Armadilha até |", "|---|---|---|---|---|"]

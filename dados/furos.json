@@ -89,7 +89,7 @@
    "texto": "(nossa leitura) fundo de pobreza na TV por assinatura. A Lei 4.454 põe o adicional na \"prestação de serviço de comunicação de televisão por assinatura\". Comunicação é essencial pela LC 194, e o ADCT (art. 82, § 1º) só deixa cobrar o adicional de \"supérfluos\". Mesmo com o decreto, a TV por assinatura paga 21,1% em 2026, acima da geral: R$ 1,10 a mais numa mensalidade de R$ 100."
   },
   "Legislacao/Estados/AM.lean · lei_contra_lc194": {
-   "tipo": "conflito",
+   "tipo": "texto-morto",
    "texto": "A lei ainda cobra 25% da luz e do combustível e 30% do telefone. A LC 194/2022 (CTN, art. 18-A) proíbe passar da geral. O órgão diz que aplica 20% por um decreto (45.973/2022) que \"inclui\" esses itens na alínea \"b\"; o texto da lei, em 15/12/2026, não mudou. Numa conta de luz de R$ 300, a diferença entre o texto e o decreto é R$ 15; num plano de celular de R$ 100, R$ 10."
   },
   "Legislacao/Estados/AM.lean · um_ano_e_ano_civil": {
@@ -128,10 +128,6 @@
    "tipo": "conflito",
    "texto": "(nossa leitura) alíquota pelo monte, não pelo quinhão. A EC 132 manda a alíquota subir \"em razão do valor do quinhão\". Um monte de 400 mil UPF dividido entre quatro filhos (100 mil cada): pela lei do Amapá, 6% para cada um, 24 mil UPF ao todo; pelo quinhão seriam 4%, 16 mil UPF. A família paga 50% a mais."
   },
-  "Legislacao/Estados/BA.lean · abaixo_da_uniao": {
-   "tipo": "conflito",
-   "texto": "Acima de R$ 25.500 por mês, o servidor baiano paga menos que o da União. A Bahia tem déficit (o STF, na ADI 6122, aceitou os 14% justamente por isso), e a EC 103 (art. 9º, § 4º) diz que, com déficit, a alíquota não pode ser menor que a da União. Nossa leitura compara o valor em cada salário."
-  },
   "Legislacao/Estados/BA.lean · degrau_15_anos": {
    "tipo": "detalhe",
    "texto": "Degrau de idade. Carro de R$ 20 mil paga R$ 500 com 15 anos e nada com 16."
@@ -167,10 +163,6 @@
   "Legislacao/Estados/CE.lean · numero_contra_extenso": {
    "tipo": "contradicao",
    "texto": "Número e extenso não batem. Numa doação de 150 mil Ufirces (R$ 944.808), a leitura pelos números dá 5.500 Ufirces de imposto e a pelo extenso 6.500: R$ 6.298,72 de diferença."
-  },
-  "Legislacao/Estados/CE.lean · reta_contra_faixas": {
-   "tipo": "conflito",
-   "texto": "(nossa leitura) a alíquota é a mesma (14%) para todo salário. A União usa faixas que sobem até 22%. Até uns R$ 21 mil o servidor do Ceará paga mais que o federal; acima de uns R$ 21,2 mil, paga menos: em R$ 30 mil, R$ 4.200 contra R$ 4.443,14. A EC 103 (art. 9º, § 4º) proíbe \"alíquota inferior à da contribuição dos servidores da União\" a quem tem déficit. Se \"alíquota\" é a de 14% do caput do art. 11 da EC 103, o Ceará cumpre; se é a tabela inteira, quem ganha mais de R$ 21,2 mil paga menos do que deveria. Não lemos a regra do Ministério da Previdência que decide isso. Pernambuco faz o mesmo."
   },
   "Legislacao/Estados/CE.lean · texto_velho_furaria_a_lc194": {
    "tipo": "texto-morto",
@@ -285,7 +277,7 @@
    "texto": "Degrau da moto: a de R$ 10.000 paga R$ 100; com um centavo a mais, R$ 200. E a de 110 cc não paga nada; com 111 cc, uma moto de R$ 9.000 paga R$ 90."
   },
   "Legislacao/Estados/MA.lean · fumacop_no_diesel": {
-   "tipo": "conflito",
+   "tipo": "texto-morto",
    "texto": "(nossa leitura) fundo de pobreza no diesel. A Lei 8.205 ainda lista o óleo diesel e o biodiesel (art. 5º, XXVI). O ADCT (art. 82, § 1º) só deixa o adicional nos \"supérfluos\", e a LC 194 diz que combustível é essencial. Desde 2023 o ICMS do diesel é um valor fixo por litro, igual no país (LC 192), e os 16,5% + 2 do texto não são usados: o texto ficou morto, mas não foi revogado."
   },
   "Legislacao/Estados/MA.lean · letra_repetida": {
@@ -299,10 +291,6 @@
   "Legislacao/Estados/MA.lean · total_contra_faixas": {
    "tipo": "conflito",
    "texto": "(nossa leitura) degrau sobre o total. A LC 227/2026 (art. 156, § 2º) manda a alíquota de cada faixa valer só \"naquilo que a exceder\". O Maranhão aplica a alíquota da faixa ao valor inteiro. Numa herança de R$ 1 milhão, R$ 60.000 pela lei do Maranhão e R$ 42.000 faixa por faixa."
-  },
-  "Legislacao/Estados/MG.lean · abaixo_da_uniao": {
-   "tipo": "conflito",
-   "texto": "Acima de R$ 36 mil por mês, o servidor de Minas paga menos que o da União, mesmo com os valores de 2020 da tabela (corrigidos, as faixas sobem e ele pagaria ainda menos). A própria LC 64 (art. 28, § 2º) e a EC 103 (art. 9º, § 4º) dizem que o estado com déficit não pode cobrar alíquota menor que a da União. Nossa leitura compara o valor pago em cada salário; a emenda não diz como comparar tabelas diferentes."
   },
   "Legislacao/Estados/MG.lean · degrau_carro_verde": {
    "tipo": "degrau",
@@ -335,10 +323,6 @@
   "Legislacao/Estados/MS.lean · fatiar_compensa": {
    "tipo": "brecha",
    "texto": "Aqui fatiar compensa, o contrário do que a LC 227 quer. R$ 150 mil de uma vez pagam R$ 4.500; em duas doações no mesmo ano (R$ 100 mil e R$ 50 mil), pagam R$ 1.500. E se a segunda cair no ano seguinte, nada."
-  },
-  "Legislacao/Estados/MS.lean · nao_progressivo": {
-   "tipo": "conflito",
-   "texto": "(nossa leitura) o MS não cumpre a progressividade da EC 132. Dividir a herança não muda o imposto."
   },
   "Legislacao/Estados/MT.lean · degrau_1000_cc": {
    "tipo": "detalhe",
@@ -468,10 +452,6 @@
    "tipo": "degrau",
    "texto": "Degrau de 1 UPF: quem devia um pouco menos que 1 UPF não paga nada; quem deve 1 UPF paga tudo. Vale para qualquer UPF."
   },
-  "Legislacao/Estados/PR.lean · quem_paga_menos": {
-   "tipo": "conflito",
-   "texto": "14% único × tabela da União. A EC 103 (art. 9º, § 4º) proíbe o estado com déficit de cobrar do servidor \"alíquota inferior à da contribuição dos servidores da União\". A União cobra 14% com reduções e aumentos por faixa. Quem ganha até R$ 21.245,97 paga mais no Paraná; quem ganha mais, paga menos. No teto (R$ 46.366,19), R$ 1.061,45 a menos por mês."
-  },
   "Legislacao/Estados/RJ.lean · degrau_300_kwh": {
    "tipo": "detalhe",
    "texto": "Degrau: a conta de 300 kWh paga R$ 52,68 de ICMS. Com 301 kWh, pelo texto da lei (31%), pagaria R$ 108,19; com o limite do CTN (22%), R$ 67,92. Mesmo com o limite, 1 kWh a mais custa R$ 15 de imposto."
@@ -508,21 +488,9 @@
    "tipo": "conflito",
    "texto": "(EC 132) a CF, art. 155, § 1º, VI, manda o ITCMD ser progressivo \"em razão do valor do quinhão\". A lei do RJ olha \"a totalidade dos bens\": uma herança de R$ 4 milhões paga R$ 320 mil com um herdeiro ou com quatro. Por quinhão e por faixas, pagaria R$ 271.140,06 com um herdeiro e R$ 183.451,44 com quatro."
   },
-  "Legislacao/Estados/RJ.lean · rj_menos_que_uniao": {
-   "tipo": "conflito",
-   "texto": "(EC 103, art. 9º, § 4º) o RJ tem déficit e não pode cobrar menos que a União. Com 14% reto, cobra menos de quem ganha a partir de R$ 21.300. No teto do serviço público, o servidor da União paga R$ 7.552,71 e o do RJ, R$ 6.491,27: R$ 1.061 a menos por mês."
-  },
-  "Legislacao/Estados/RN.lean · dobro_por_salario": {
-   "tipo": "conflito",
-   "texto": "(nossa leitura) o dobro, conta a conta. A Lei 9.717 (art. 2º) não deixa o ente pagar mais que o dobro do servidor. Em 2025 (26%), para quem ganha R$ 3 mil o Estado põe R$ 780, mais que o dobro dos R$ 330 do servidor; para quem ganha R$ 10 mil, fica abaixo. A lei federal fala do total da folha, que não conferimos."
-  },
   "Legislacao/Estados/RN.lean · importado": {
    "tipo": "conflito",
    "texto": "(nossa leitura) carro importado paga mais. \"Automóveis e motos de fabricação estrangeira\" estão nos 25%; o nacional, na geral. Num carro de R$ 100 mil, R$ 5.000 a mais pela alíquota do texto. A Constituição (art. 152) proíbe diferença de imposto \"em razão de sua procedência\"; não procuramos decisão do STF."
-  },
-  "Legislacao/Estados/RN.lean · topo_contra_uniao": {
-   "tipo": "conflito",
-   "texto": "(nossa leitura) no topo, paga menos que na União. No teto (R$ 46.366,19), R$ 7.429,90 contra R$ 7.552,71: a última faixa é 18%; a da União chega a 22%. A troca de lado fica entre R$ 30 mil e R$ 35 mil. A EC 103 (art. 9º, § 4º) não deixa quem tem déficit cobrar menos que a União."
   },
   "Legislacao/Estados/RN.lean · tv_por_assinatura": {
    "tipo": "conflito",
@@ -555,10 +523,6 @@
   "Legislacao/Estados/RO.lean · degrau_luz": {
    "tipo": "detalhe",
    "texto": "Degrau na conta de luz (nossa leitura): com o kWh a R$ 1, a casa que gasta 220 kWh paga R$ 37,40 de ICMS; com 221 kWh, R$ 43,10 (a alíquota maior vale para a conta toda)."
-  },
-  "Legislacao/Estados/RR.lean · abaixo_do_inss": {
-   "tipo": "conflito",
-   "texto": "Entre R$ 6.940 e R$ 8.755, o servidor paga menos que o empregado do setor privado. No teto do INSS (R$ 8.475,55): R$ 954,57 do servidor de Roraima, R$ 988,09 do empregado no INSS. A EC 103 (art. 9º, § 4º) diz que a alíquota do Estado não pode ficar abaixo da do INSS nem quando não há déficit (nossa leitura, comparando o que cada um paga). Com R$ 5 mil, o servidor paga mais (R$ 550 contra R$ 501,51)."
   },
   "Legislacao/Estados/RR.lean · aviao_paga": {
    "tipo": "conflito",
@@ -672,10 +636,6 @@
    "tipo": "contradicao",
    "texto": "(erro de digitação no texto da Alesp) o § 1º, item 15 (materiais de construção) diz \"2% (doze por cento)\". Por extenso é 12%; em número, 2%. Registramos as duas leituras."
   },
-  "Legislacao/Estados/SP.lean · sp_menos_que_uniao": {
-   "tipo": "conflito",
-   "texto": "(EC 103, art. 9º, § 4º) estado com déficit não pode cobrar do servidor menos que a União. Pela tabela progressiva, SP cobra menos que a União de quem ganha a partir de R$ 33 mil. No teto do serviço público (R$ 46.366,19), o servidor da União paga R$ 7.552,71 e o de SP, R$ 7.149,38: R$ 403 a menos por mês."
-  },
   "Legislacao/Estados/TO.lean · cerveja_dois_numeros": {
    "tipo": "contradicao",
    "texto": "(nossa leitura) o inciso II perdeu a exceção. Até 2023 ele dizia \"18% nas operações internas, exceto as de que tratam os incisos I e VI\"; a Lei 4.141 reescreveu \"20% nas operações e prestações internas\", sem a exceção. Ao pé da letra, os dois incisos valem para a cerveja: R$ 2,90 ou R$ 2 numa lata de R$ 10. Vale a regra especial (29%), mas o texto ficou contraditório."
@@ -705,16 +665,12 @@
    "texto": "(nossa leitura) o elétrico só é isento se comprado no Tocantins. Um elétrico de R$ 200 mil e 150 cv comprado em Palmas não paga em 2026 e 2027 e paga R$ 3.500, R$ 4.200 e R$ 4.900 de 2028 a 2030; comprado em Goiânia, paga R$ 7.000 já em 2026. A Constituição (art. 152) proíbe diferença de imposto \"em razão de sua procedência\"; Goiás faz o mesmo com o carro novo."
   },
   "Legislacao/Estados/TO.lean · fecoep_na_gasolina": {
-   "tipo": "conflito",
+   "tipo": "texto-morto",
    "texto": "(nossa leitura) fundo de pobreza sobre gasolina. A Constituição (ADCT, art. 82, § 1º) só deixa o adicional de até 2 pontos sobre produtos supérfluos. O § 11 o põe sobre todo o inciso I, que inclui gasolina, álcool e comunicação. Pela letra, um tanque de R$ 200 pagaria R$ 58; pelo que vale hoje, R$ 40."
   },
   "Legislacao/Estados/TO.lean · pelo_monte": {
    "tipo": "conflito",
    "texto": "(nossa leitura) alíquota pelo monte. A EC 132 manda a alíquota subir com o quinhão; o § 1º do art. 61 a acha pelo total. Três filhos herdam R$ 1 milhão cada: pela lei, 8% para cada um (o monte passa de R$ 2 milhões), R$ 240 mil; pelo quinhão, 6%, R$ 180 mil. E o mesmo quinhão de R$ 30 mil paga R$ 600 numa herança pequena e R$ 2.400 numa grande."
-  },
-  "Legislacao/Estados/TO.lean · professor_passa_do_dobro": {
-   "tipo": "conflito",
-   "texto": "(nossa leitura) com o professor, o Estado passa do dobro. A Lei 9.717 (art. 2º) limita a parte do ente a duas vezes a do servidor: 28%. Com o adicional de 8%, o Estado põe 36%: num salário de R$ 6 mil, R$ 2.160 contra R$ 840 do professor. A lei chama os 8% de \"suplementar, de caráter compensatório\", e as regras federais tratam a alíquota suplementar à parte; fica a pergunta."
   },
   "Legislacao/Estados/TO.lean · texto_acima_da_geral": {
    "tipo": "texto-morto",

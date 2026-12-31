@@ -22,6 +22,7 @@ Lean confere a conta; a leitura do texto é nossa, e nenhum advogado conferiu.
 | [Furos/Motor.lean](Furos/Motor.lean) | o caçador: varre uma regra e acha cada degrau, no centavo |
 | [Furos/Regras.lean](Furos/Regras.lean) | as regras que ele vigia, uma por linha |
 | [tipos.json](tipos.json) | o tipo de cada furo que já estava escrito nas leis (contradição, conflito, brecha...) |
+| [releitura.json](releitura.json) | o que a releitura do texto oficial disse de cada caso, e por que alguns saíram da lista |
 | [scripts/rotina.py](scripts/rotina.py) | a rodada: busca as leis novas, varre, refaz a lista e diz só o que mudou |
 
 ```bash

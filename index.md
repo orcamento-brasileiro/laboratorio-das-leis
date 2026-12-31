@@ -24,6 +24,10 @@ Um furo aqui não é prova de erro: pode ser escolha de quem fez a lei. O comput
 leitura do texto é nossa, e nenhum advogado conferiu. Quem decide se uma lei contraria a Constituição é
 a Justiça.
 
+Os 47 casos que pareciam contrariar uma lei maior foram relidos no texto da lei em 31/12/2026. Ficaram
+33, com o artigo de cada um; 3 eram texto que não vale mais, e 11
+[saíram da lista](FUROS.md#saíram-da-lista-depois-da-releitura), com o motivo.
+
 Achou um engano, ou sabe de um furo que falta?
 [Conte aqui](https://github.com/orcamento-brasileiro/furos-nas-leis/issues).
 
