@@ -1,4 +1,5 @@
 name = "laboratorio_das_leis"
+license = "AGPL-3.0-only"
 defaultTargets = ["Furos"]
 
 # As leis vêm do repositório delas. Aqui não há cópia de lei nenhuma.
