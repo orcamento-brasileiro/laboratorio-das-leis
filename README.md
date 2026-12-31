@@ -1,10 +1,10 @@
-# Furos nas leis (experimental)
+# Laboratório das Leis (experimental)
 
-Um laboratório que procura furos nas leis de impostos do Brasil: pontos em que receber R$ 0,01 a mais
+Procura furos nas leis de impostos do Brasil: pontos em que receber R$ 0,01 a mais
 deixa a pessoa com menos dinheiro, artigos que se contradizem, texto que a Justiça já derrubou e
 continua na lei, regras que parecem contrariar a Constituição.
 
-A lista está em [FUROS.md](FUROS.md) e na [página](https://orcamento-brasileiro.github.io/furos-nas-leis/).
+A lista está em [FUROS.md](FUROS.md) e na [página](https://orcamento-brasileiro.github.io/laboratorio-das-leis/).
 Uma vez por dia a rotina busca as leis novas e abre uma issue com o que mudou.
 
 As leis não ficam aqui. Elas estão escritas em Lean em

@@ -1,11 +1,11 @@
 ---
-title: Furos nas leis
+title: Laboratório das Leis
 ---
 
-# Furos nas leis
+# Laboratório das Leis
 
-**Página experimental.** Um laboratório do [Orçamento Brasileiro](https://orcamento.com.br) que usa o
-computador para procurar furos nas leis de impostos do Brasil.
+**Página experimental** do [Orçamento Brasileiro](https://orcamento.com.br). Aqui o computador
+procura furos nas leis de impostos do Brasil.
 
 **[Ver a lista de furos](FUROS.md)**
 
@@ -29,12 +29,12 @@ Os 47 casos que pareciam contrariar uma lei maior foram relidos no texto da lei 
 [saíram da lista](FUROS.md#saíram-da-lista-depois-da-releitura), com o motivo.
 
 Achou um engano, ou sabe de um furo que falta?
-[Conte aqui](https://github.com/orcamento-brasileiro/furos-nas-leis/issues).
+[Conte aqui](https://github.com/orcamento-brasileiro/laboratorio-das-leis/issues).
 
 ## Como funciona
 
 As leis estão escritas em Lean, uma linguagem em que o computador confere cada conta, em
 [outro projeto](https://github.com/orcamento-brasileiro/legislacao-tributaria-em-lean). Uma vez por
 dia, este laboratório busca a versão nova delas, procura de novo e avisa o que mudou nas
-[issues](https://github.com/orcamento-brasileiro/furos-nas-leis/issues).
-[Ver o código](https://github.com/orcamento-brasileiro/furos-nas-leis).
+[issues](https://github.com/orcamento-brasileiro/laboratorio-das-leis/issues).
+[Ver o código](https://github.com/orcamento-brasileiro/laboratorio-das-leis).

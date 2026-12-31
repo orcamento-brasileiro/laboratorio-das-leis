@@ -94,7 +94,7 @@ def main():
     n_degraus = sum(len(r["degraus"]) for r in regras)
 
     o = ["<!-- Gerado por scripts/lista.py. Não edite à mão. -->", "", "# Lista de furos", "",
-         "**Laboratório.** Nada aqui foi conferido por um advogado, e um furo não é prova de erro: pode ser escolha de quem fez a lei. "
+         "**Experimental.** Nada aqui foi conferido por um advogado, e um furo não é prova de erro: pode ser escolha de quem fez a lei. "
          "O Lean confere a conta; a leitura do texto é nossa.", "",
          "| O que é | Quantos |", "|---|---|",
          f"| [Degraus que o caçador achou sozinho](#degraus-que-o-caçador-achou-sozinho) | {n_degraus} em {sum(bool(r['degraus']) for r in regras)} de {len(regras)} regras |"]

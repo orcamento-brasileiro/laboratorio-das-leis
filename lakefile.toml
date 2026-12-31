@@ -1,4 +1,4 @@
-name = "furos_nas_leis"
+name = "laboratorio_das_leis"
 defaultTargets = ["Furos"]
 
 # As leis vêm do repositório delas. Aqui não há cópia de lei nenhuma.

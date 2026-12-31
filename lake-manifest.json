@@ -12,6 +12,6 @@
    "inputRev": "main",
    "inherited": false,
    "configFile": "lakefile.toml"}],
- "name": "furos_nas_leis",
+ "name": "laboratorio_das_leis",
  "lakeDir": ".lake",
  "fixedToolchain": false}
