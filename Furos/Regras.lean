@@ -74,8 +74,10 @@ def heranca1 : List Regra := [
   ⟨"MA", "herança", "Legislacao/Estados/MA.lean", Estados.MA.heranca, 10000000⟩,
   ⟨"MA", "doação", "Legislacao/Estados/MA.lean", Estados.MA.doacao, 10000000⟩,
   ⟨"MG", "doação", "Legislacao/Estados/MG.lean", Estados.MG.itcdDoacao, 10000000⟩,
-  ⟨"MS", "herança", "Legislacao/Estados/MS.lean", Estados.MS.heranca, 10000000⟩,
-  ⟨"MS", "doação", "Legislacao/Estados/MS.lean", Estados.MS.doacaoUnica, 10000000⟩]
+  ⟨"MS", "herança, até 31/3/2027", "Legislacao/Estados/MS.lean", Estados.MS.heranca, 10000000⟩,
+  ⟨"MS", "herança, a partir de 1º/4/2027", "Legislacao/Estados/MS.lean", Estados.MS.heranca2027, 10000000⟩,
+  ⟨"MS", "doação, até 31/3/2027", "Legislacao/Estados/MS.lean", Estados.MS.doacaoUnica, 10000000⟩,
+  ⟨"MS", "doação, a partir de 1º/4/2027", "Legislacao/Estados/MS.lean", Estados.MS.doacao2027, 10000000⟩]
 
 def heranca2 : List Regra := [
   ⟨"MT", "herança", "Legislacao/Estados/MT.lean", Estados.MT.heranca, 10000000⟩,

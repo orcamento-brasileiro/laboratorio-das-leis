@@ -1,5 +1,5 @@
 {
- "leis": "ca4f92099cdc2580cf7db54b84c989b0e877cc64",
+ "leis": "b27a8488eadc4244ca6b57cf0c8f5e4a618a43e5",
  "regras": [
   {
    "onde": "União",
@@ -946,7 +946,21 @@
   },
   {
    "onde": "MS",
-   "regra": "doação",
+   "regra": "doação, a partir de 1º/4/2027",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 1500.0,
+     "ate": 101546.4
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MS",
+   "regra": "doação, até 31/3/2027",
    "modulo": "Legislacao/Estados/MS.lean",
    "procurou_ate": 10000000,
    "degraus": [
@@ -960,7 +974,21 @@
   },
   {
    "onde": "MS",
-   "regra": "herança",
+   "regra": "herança, a partir de 1º/4/2027",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "procurou_ate": 10000000,
+   "degraus": [
+    {
+     "em": 100000.0,
+     "salto": 3000.0,
+     "ate": 103191.49
+    }
+   ],
+   "quedas": []
+  },
+  {
+   "onde": "MS",
+   "regra": "herança, até 31/3/2027",
    "modulo": "Legislacao/Estados/MS.lean",
    "procurou_ate": 10000000,
    "degraus": [
@@ -1740,7 +1768,15 @@
   },
   {
    "onde": "MS",
-   "regra": "doação",
+   "regra": "doação, a partir de 1º/4/2027",
+   "modulo": "Legislacao/Estados/MS.lean",
+   "pedacos": 10,
+   "de_uma_vez": 28500.0,
+   "economia": 28500.0
+  },
+  {
+   "onde": "MS",
+   "regra": "doação, até 31/3/2027",
    "modulo": "Legislacao/Estados/MS.lean",
    "pedacos": 10,
    "de_uma_vez": 30000.0,

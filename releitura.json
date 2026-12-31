@@ -22,11 +22,13 @@
    }
   },
   "Legislacao/Estados/CE.lean": {
-   "total_contra_quinhao": "O texto diz isso. A lei nova da herança (Lei 20.075, de 21/12/2026, lida no LegisWeb), que vale a partir de 2027, repete a regra no art. 26, § 1º, com as mesmas faixas.",
+   "total_contra_quinhao": "O texto diz isso, na lei antiga e na nova, que vale a partir de 1º/1/2027 (lida no [LegisWeb](https://www.legisweb.com.br/legislacao/?id=506852)).",
    "reta_contra_faixas": {
     "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita alíquota única de 14% para o estado com déficit. Cobrar menos que a União de um salário alto não é, por si só, contra a regra."
    },
-   "numero_contra_extenso": "A lei nova (Lei 20.075, de 21/12/2026, lida no LegisWeb) corrige esse ponto a partir de 2027: número e extenso dizem 150 mil Ufirces."
+   "numero_contra_extenso": {
+    "saiu": "Lei nova resolveu: a [Lei 20.075](https://www.legisweb.com.br/legislacao/?id=506852), de 21/12/2026, vale a partir de 1º/1/2027 e escreve o número e o extenso iguais."
+   }
   },
   "Legislacao/Estados/DF.lean": {
    "texto_acima_da_geral": "O texto diz isso (art. 18). A gasolina paga hoje um valor fixo por litro (LC 192), então os 25% dela não são usados.",
@@ -56,13 +58,13 @@
    "nao_progressivo": {
     "saiu": "Lei nova resolveu: a [Lei 6.678](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/17/DO12364_17_12_2026.pdf), de 16/12/2026, cobra 2%, 4% e 6% sobre a parte de cada herdeiro, a partir de 1º/4/2027."
    },
-   "fatiar_compensa": "A [Lei 6.678](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/17/DO12364_17_12_2026.pdf), de 16/12/2026, muda essa conta a partir de 1º/4/2027: passa a somar as doações dos 12 meses anteriores."
+   "fatiar_compensa": "A lei que fecha isso é a [Lei 6.678](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/17/DO12364_17_12_2026.pdf), de 16/12/2026."
   },
   "Legislacao/Estados/MT.lean": {
    "fundo_na_comunicacao": "O texto diz isso, e o STF concordou (ADI 7.815): esse adicional deixa de valer em 1º de janeiro de 2027."
   },
   "Legislacao/Estados/PB.lean": {
-   "fundo_em_essencial": "O texto diz isso (Lei 7.611/2004, art. 2º). No telefone, o [STF já decidiu](https://noticias.stf.jus.br/?p=160690) que o adicional é inconstitucional; a cobrança pode ir só até 31/12/2026.",
+   "fundo_em_essencial": "O texto diz isso (Lei 7.611/2004, art. 2º). Sobre o telefone, veja a [notícia do STF](https://noticias.stf.jus.br/?p=160690).",
    "monte_contra_quinhao": "O texto diz isso (Lei 5.123, art. 7º, lida no LegisWeb com mudanças até setembro de 2026)."
   },
   "Legislacao/Estados/PE.lean": {
@@ -79,7 +81,7 @@
   },
   "Legislacao/Estados/RJ.lean": {
    "essenciais_acima_da_geral": "O texto diz isso (Lei 2.657, art. 14, VIII, XX e XXVII). A gasolina paga hoje um valor fixo por litro (LC 192), então os 32% não são usados.",
-   "limiteAdct": "O texto diz isso (LC 210/2023, art. 2º, I e IV). **Correção:** há decisão do STF, sim. Em março de 2026 ele [derrubou o adicional](https://noticias.stf.jus.br/?p=160690) sobre telefone e energia; a cobrança pode ir só até 31/12/2026, sem devolução.",
+   "limiteAdct": "O texto diz isso (LC 210/2023, art. 2º, I e IV). Sobre energia e telefone, veja a [notícia do STF](https://noticias.stf.jus.br/?p=160690).",
    "quinhao_rj": "O texto diz isso (Lei 7.174/2015, art. 26: \"considerando-se a totalidade dos bens e direitos transmitidos\").",
    "rj_menos_que_uniao": {
     "saiu": "A regra nacional ([Portaria 1.467/2022](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/portarias), art. 11, texto de junho de 2024) aceita alíquota única de 14% para o estado com déficit. Cobrar menos que a União de um salário alto não é, por si só, contra a regra."

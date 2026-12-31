@@ -160,17 +160,13 @@
    "tipo": "detalhe",
    "texto": "Degrau dos 15 anos: um carro de R$ 20 mil e 80 cv paga R$ 500 com 15 anos e nada com 16."
   },
-  "Legislacao/Estados/CE.lean · numero_contra_extenso": {
-   "tipo": "contradicao",
-   "texto": "Número e extenso não batem. Numa doação de 150 mil Ufirces (R$ 944.808), a leitura pelos números dá 5.500 Ufirces de imposto e a pelo extenso 6.500: R$ 6.298,72 de diferença."
-  },
   "Legislacao/Estados/CE.lean · texto_velho_furaria_a_lc194": {
    "tipo": "texto-morto",
    "texto": "O art. 44 da Lei 12.670 nunca foi reescrito. Lido sozinho, ele cobraria 25% da conta de luz e 28% do telefone, acima da geral, o que a LC 194 proíbe. A regra certa está numa lei à parte (18.154), e o texto consolidado da Assembleia não avisa. Numa conta de luz de R$ 200, a diferença é de R$ 10."
   },
   "Legislacao/Estados/CE.lean · total_contra_quinhao": {
    "tipo": "conflito",
-   "texto": "(nossa leitura) o Ceará é progressivo pelo total da herança, não pelo quinhão. O art. 17, § 1º, manda definir as alíquotas pela \"soma do valor da totalidade dos bens e direitos transmitidos\". A Constituição (art. 155, § 1º, VI, desde a EC 132) diz \"em razão do valor do quinhão\". Uma herança de 400 mil Ufirces (R$ 2,52 milhões) com quatro filhos paga 30.600 Ufirces pelo total e 26.400 pelos quinhões: uns R$ 26 mil a mais."
+   "texto": "(nossa leitura) o Ceará é progressivo pelo total da herança, não pelo quinhão. A Lei 20.075/2026 (art. 26, § 1º) manda definir as alíquotas pela \"soma do valor da totalidade dos bens e direitos transmitidos\", como a lei antiga já fazia. A Constituição (art. 155, § 1º, VI, desde a EC 132) diz \"em razão do valor do quinhão\". Uma herança de 400 mil Ufirces (R$ 2,52 milhões) com quatro filhos paga 30.600 Ufirces pelo total e 26.400 pelos quinhões: uns R$ 26 mil a mais."
   },
   "Legislacao/Estados/DF.lean · degrau_15_anos": {
    "tipo": "detalhe",
@@ -316,13 +312,17 @@
    "tipo": "detalhe",
    "texto": "Degrau dos 15 anos: o carro de R$ 15 mil paga R$ 450 em 2027 com 15 anos e nada com 16."
   },
+  "Legislacao/Estados/MS.lean · degrau_em_2027": {
+   "tipo": "degrau",
+   "texto": "O degrau continua, pela metade: R$ 100.000 não pagam; com R$ 0,01 a mais, a herança paga R$ 3.000 e a doação, R$ 1.500."
+  },
   "Legislacao/Estados/MS.lean · degrau_heranca": {
    "tipo": "degrau",
-   "texto": "Degrau da herança: R$ 100.000 não pagam; R$ 100.000,01 pagam R$ 6.000."
+   "texto": "Degrau da herança, até 31/3/2027: R$ 100.000 não pagam; R$ 100.000,01 pagam R$ 6.000."
   },
   "Legislacao/Estados/MS.lean · fatiar_compensa": {
    "tipo": "brecha",
-   "texto": "Aqui fatiar compensa, o contrário do que a LC 227 quer. R$ 150 mil de uma vez pagam R$ 4.500; em duas doações no mesmo ano (R$ 100 mil e R$ 50 mil), pagam R$ 1.500. E se a segunda cair no ano seguinte, nada."
+   "texto": "Até 31/3/2027, fatiar compensa, o contrário do que a LC 227 quer. R$ 150 mil de uma vez pagam R$ 4.500; em duas doações no mesmo ano (R$ 100 mil e R$ 50 mil), pagam R$ 1.500. E se a segunda cair no ano seguinte, nada. A Lei 6.678 fecha isso dentro de 12 meses (`fatiar_em_doze_meses`)."
   },
   "Legislacao/Estados/MT.lean · degrau_1000_cc": {
    "tipo": "detalhe",
@@ -394,7 +394,7 @@
   },
   "Legislacao/Estados/PB.lean · fundo_em_essencial": {
    "tipo": "conflito",
-   "texto": "(nossa leitura) a lei do FUNCEP ainda lista gasolina, comunicação e energia, três coisas que a LC 194 chama de essenciais. O ADCT (art. 82, § 1º) só deixa o adicional sobre \"supérfluos\"."
+   "texto": "(nossa leitura) a lei do FUNCEP ainda lista gasolina, comunicação e energia, três coisas que a LC 194 chama de essenciais. O ADCT (art. 82, § 1º) só deixa o adicional sobre \"supérfluos\". O STF já derrubou o da comunicação, a partir de 2027 (ADI 7.716); a gasolina e a energia não estavam nesse processo."
   },
   "Legislacao/Estados/PB.lean · letra_cobra_acima_da_geral": {
    "tipo": "texto-morto",
@@ -456,6 +456,10 @@
    "tipo": "detalhe",
    "texto": "Degrau: a conta de 300 kWh paga R$ 52,68 de ICMS. Com 301 kWh, pelo texto da lei (31%), pagaria R$ 108,19; com o limite do CTN (22%), R$ 67,92. Mesmo com o limite, 1 kWh a mais custa R$ 15 de imposto."
   },
+  "Legislacao/Estados/RJ.lean · degrau_300_kwh_em_2027": {
+   "tipo": "detalhe",
+   "texto": "O degrau cai pela metade em 2027: a conta de 301 kWh passa a pagar R$ 60,20 de ICMS, R$ 7,52 a mais que a de 300 kWh."
+  },
   "Legislacao/Estados/RJ.lean · degrau_400_mil_ufir": {
    "tipo": "degrau",
    "texto": "Degrau: a herança de R$ 1.984.160 (400 mil UFIR) paga R$ 138.891,20; com R$ 1 a mais, paga R$ 158.732,88. Um real a mais custa R$ 19.841,68."
@@ -478,7 +482,7 @@
   },
   "Legislacao/Estados/RJ.lean · limiteAdct": {
    "tipo": "conflito",
-   "texto": "(fundo de pobreza acima do limite) o ADCT, art. 82, § 1º, permite adicional \"de até dois pontos percentuais\" e só \"sobre os produtos e serviços supérfluos\". O RJ cobra 2 pontos sobre quase tudo e 4 sobre energia acima de 300 kWh e telecomunicação, que o CTN, art. 18-A, diz que \"não podem ser tratados como supérfluos\". A EC 42/2003, art. 4º, deixou valer os adicionais anteriores a ela até 2010, e a EC 67/2010 prorrogou \"o prazo de vigência do Fundo\"; o 2º ponto sobre energia e telefone é de lei posterior (hoje LC 217/2023). Nossa leitura; não achamos decisão do STF sobre o FECP depois da LC 194."
+   "texto": "(fundo de pobreza acima do limite) o ADCT, art. 82, § 1º, permite adicional \"de até dois pontos percentuais\" e só \"sobre os produtos e serviços supérfluos\". A lei do RJ cobra 2 pontos sobre quase tudo e 4 sobre energia acima de 300 kWh e telecomunicação, que o CTN, art. 18-A, diz que \"não podem ser tratados como supérfluos\". O STF decidiu (4/3/2026, por unanimidade): em energia e telecomunicação o adicional ficou inconstitucional com a LC 194/2022, mas pode ser cobrado até 31/12/2026, sem devolução (`fecpNoAno`). Para os outros produtos, a EC 42/2003, art. 4º, deixou valer os adicionais anteriores a ela até 2010, e a EC 67/2010 prorrogou \"o prazo de vigência do Fundo\"."
   },
   "Legislacao/Estados/RJ.lean · parte_do_estado": {
    "tipo": "contradicao",
